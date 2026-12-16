@@ -12,15 +12,15 @@ const TEXT_PLACEHOLDER = '#94A3B8';
 const BORDER = '#E2E8F0';
 const FILTER_BG = '#F8FAFC';
 
-export default function Opac({ onPageChange }) {
+export default function Opac({ onPageChange = null, initialQuery = '' }) {
   void onPageChange;
   const [kategori, setKategori] = useState('Judul');
-  const [keyword, setKeyword] = useState('');
+  const [keyword, setKeyword] = useState(initialQuery);
   const [pengarang, setPengarang] = useState('');
   const [penerbit, setPenerbit] = useState('');
   const [subjek, setSubjek] = useState('');
   const [tahun, setTahun] = useState('');
-  const [applied, setApplied] = useState({ kategori: 'Judul', keyword: '', pengarang: '', penerbit: '', subjek: '', tahun: '' });
+  const [applied, setApplied] = useState({ kategori: 'Judul', keyword: initialQuery, pengarang: '', penerbit: '', subjek: '', tahun: '' });
   const [loadTick, setLoadTick] = useState(0);
   const [hoverCari, setHoverCari] = useState(false);
   const [hoverReload, setHoverReload] = useState(false);

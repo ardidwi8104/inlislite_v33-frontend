@@ -33,7 +33,7 @@ export default function Home({ onPageChange }: HomeProps) {
       </a>
       <div className="site-topbar">
         <Header />
-        <Navbar currentPage="home" onPageChange={changePage} />
+        <Navbar />
       </div>
       <main id="main-content" className="flex-fill w-100 overflow-x-hidden" tabIndex={-1}>
         <section className="position-relative px-0 pt-0 pb-6">
