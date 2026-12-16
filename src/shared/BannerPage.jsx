@@ -1,15 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import TambahEditBanner from './TambahEditBanner';
 import { ConfirmModal, SuccessModal } from '../petugas/koleksi/helpers';
+import { bannerData } from '../data/bannerData';
 
-const initialBanners = [
-  { no: 1, title: 'Banner utama', file: '/banner/20260527_1779891359_4b7007248d38c0dac1c4.webp', width: 3168, height: 1344, text: '', status: 'ACTIVE' },
-  { no: 2, title: 'Banner pendukung', file: '/banner/20260527_1779891390_317be78295d8b6700d3d.webp', width: 3229, height: 937, text: '', status: 'ACTIVE' },
-  { no: 3, title: 'Banner hero', file: '/banner/banner-hero.png', width: 1920, height: 600, text: '', status: 'ACTIVE' },
-  { no: 4, title: 'Foto kegiatan 1', file: '/foto/FB_IMG_1649089559306.jpg', width: 1200, height: 800, text: 'Selamat datang di INLISLite 3.3', status: 'ACTIVE' },
-  { no: 5, title: 'Foto kegiatan 2', file: '/foto/IMG-20250425-WA0019.jpg', width: 1200, height: 800, text: 'Selamat datang di Layanan Digital', status: 'ACTIVE' },
-  { no: 6, title: 'Foto kegiatan 3', file: '/foto/WhatsApp-Image-2022-04-18-at-04.59.57-780x470.jpeg', width: 780, height: 470, text: 'Selamat datang di Perpustakaan Mitra', status: 'ACTIVE' },
-];
+const initialBanners = bannerData;
 
 export default function BannerPage() {
   const [banners, setBanners] = useState(initialBanners);
