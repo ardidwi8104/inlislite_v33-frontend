@@ -1,9 +1,10 @@
-import '../globals.css';
+﻿import '../globals.css';
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Header from '@/components/Header';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import PageFade from '@/components/PageFade';
 
 export const metadata: Metadata = {
   title: 'Perpustakaan Mitra | INLISLite 3.3',
@@ -23,7 +24,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <Navbar />
         </div>
         <main id="main-content" className="flex-fill w-100" tabIndex={-1}>
-          {children}
+          <PageFade>{children}</PageFade>
         </main>
         <Footer />
       </body>

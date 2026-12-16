@@ -4910,3 +4910,15 @@ table { width: 100%; }
   .page-cta-actions { width: 100%; flex-wrap: wrap; }
   .login-card, .login-split { width: 100% !important; max-width: 100% !important; }
 }
+
+/* Public page fade-in (visitor pages only; header/footer excluded) */
+.public-page-fade {
+  animation: publicFadeIn .45s ease both;
+}
+@keyframes publicFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .public-page-fade { animation: none; }
+}
