@@ -4911,14 +4911,21 @@ table { width: 100%; }
   .login-card, .login-split { width: 100% !important; max-width: 100% !important; }
 }
 
-/* Public page fade-in (visitor pages only; header/footer excluded) */
-.public-page-fade {
-  animation: publicFadeIn .45s ease both;
+/* Public scroll reveal (visitor pages only; header/footer excluded) */
+.public-page-fade .reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .6s ease, transform .6s ease;
+  will-change: opacity, transform;
 }
-@keyframes publicFadeIn {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
+.public-page-fade .reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 @media (prefers-reduced-motion: reduce) {
-  .public-page-fade { animation: none; }
+  .public-page-fade .reveal-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
 }
