@@ -13,13 +13,12 @@
     "declaration": true,
     "skipLibCheck": true,
     "sourceMap": true,
-    "baseUrl": ".",
     "paths": {
       "~/*": [
-        "src/*"
+        "./src/*"
       ],
       "@/*": [
-        "src/*"
+        "./src/*"
       ]
     },
     "allowJs": true,
