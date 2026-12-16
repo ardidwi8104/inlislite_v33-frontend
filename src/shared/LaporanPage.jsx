@@ -55,7 +55,7 @@ export default function LaporanPage({ config }) {
           <span className="berita-topbar-icon" aria-hidden="true"><i className="fa-solid fa-chart-column"></i></span>
           <div>
             <h1 className="berita-topbar-title">{title}</h1>
-            <p className="berita-topbar-sub">{subtitle}{path ? ` · ${path}` : ''}</p>
+            <p className="berita-topbar-sub">{subtitle}{path ? ` Â· ${path}` : ''}</p>
           </div>
         </div>
         <nav className="berita-breadcrumb" aria-label="breadcrumb">

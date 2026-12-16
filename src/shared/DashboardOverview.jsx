@@ -78,7 +78,7 @@ function WideStatCard({ bg, label, value, icon }) {
   );
 }
 
-export default function DashboardOverview({ stats = {}, onSendReport, title = 'Dashboard', subtitle = 'Sistem Manajemen Perpustakaan Digital — Ringkasan data dan aktivitas.' }) {
+export default function DashboardOverview({ stats = {}, onSendReport, title = 'Dashboard', subtitle = 'Sistem Manajemen Perpustakaan Digital â€” Ringkasan data dan aktivitas.' }) {
   /* Prop `stats` tetap diterima agar kompatibel dengan pemanggil
      (DashboardAdmin / DashboardPetugas), namun kartu-kartu di bawah ini
      selalu memakai angka statis sesuai spesifikasi visual. */

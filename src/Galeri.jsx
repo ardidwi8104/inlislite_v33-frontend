@@ -1,13 +1,11 @@
 import React from 'react';
+import { newsData } from './data/beritaData';
 
-const galleryData = [
-  { id: 1, title: 'Kegiatan Literasi', image: '/berita/20260525_1779692444_56ff96b0e43c16323dd6.jpg' },
-  { id: 2, title: 'FGD Pengelolaan Perpustakaan', image: '/berita/thumb_20260517_1779015332_7f282eee5b93c76e694d.jpg' },
-  { id: 3, title: 'Sharing Knowledge ke Perpustakaan UI', image: '/berita/20260517_1779015332_7f282eee5b93c76e694d.jpg' },
-  { id: 4, title: 'Sosialisasi INLISLite 3.3', image: '/berita/thumb_20260525_1779692444_56ff96b0e43c16323dd6.jpg' },
-  { id: 5, title: 'Kunjungan dan Benchmarking', image: '/berita/20260525_1779692444_56ff96b0e43c16323dd6.jpg' },
-  { id: 6, title: 'Pembinaan Perpustakaan', image: '/berita/thumb_20260517_1779015332_7f282eee5b93c76e694d.jpg' },
-];
+const galleryData = newsData.map((item) => ({
+  id: item.id,
+  title: item.title,
+  image: item.thumbnail,
+}));
 
 /* Foto galeri dari Berita (diunggah lewat popup tambah/edit Berita di backoffice).
    Data tersimpan di localStorage kunci 'inlislite.berita.v1'. */
@@ -36,7 +34,7 @@ export default function Galeri({ onPageChange }) {
     return true;
   });
   return (
-    <section className="py-4" style={{ backgroundColor: '#f8f9fa', minHeight: '80vh' }}>
+    <section className="py-4" style={{ backgroundColor: '#f8f9fa', minHeight: '80vh', paddingBottom: '3rem' }}>
       <div className="container-fluid px-2 px-sm-3 px-md-4 px-lg-5">
         <div className="mb-4" style={{ maxWidth: '70ch' }}>
           <p

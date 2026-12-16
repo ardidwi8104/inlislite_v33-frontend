@@ -81,7 +81,7 @@ export default function PerpanjanganAnggota() {
             <label className="form-label fw-semibold small">Anggota *</label>
             <select className="form-select" value={form.anggotaId} onChange={(e) => setForm({ ...form, anggotaId: e.target.value })} required>
               <option value="">Pilih anggota...</option>
-              {anggota.map((a) => <option key={a.id} value={a.id}>{a.nama} — {a.noAnggota}</option>)}
+              {anggota.map((a) => <option key={a.id} value={a.id}>{a.nama} â€” {a.noAnggota}</option>)}
             </select>
           </div>
           <div className="col-12">

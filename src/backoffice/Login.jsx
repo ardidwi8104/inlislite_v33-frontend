@@ -9,9 +9,9 @@ const ACCOUNTS = {
 
 export default function Login({ onLogin, onBackToSite }) {
   const slides = [
-    { src: '/foto/FB_IMG_1649089559306.jpg', title: 'INLISLite 3.3', text: 'Sistem Informasi Perpustakaan Terintegrasi untuk Perpustakaan Mitra.' },
-    { src: '/foto/IMG-20250425-WA0019.jpg', title: 'Layanan Digital', text: 'Akses katalog, keanggotaan, dan sirkulasi dalam satu portal.' },
-    { src: '/foto/WhatsApp-Image-2022-04-18-at-04.59.57-780x470.jpeg', title: 'Perpustakaan Mitra', text: 'Mitra Perpustakaan Nasional RI untuk layanan berkualitas.' },
+    { src: '', title: 'INLISLite 3.3', text: 'Sistem Informasi Perpustakaan Terintegrasi untuk Perpustakaan Mitra.' },
+    { src: '', title: 'Layanan Digital', text: 'Akses katalog, keanggotaan, dan sirkulasi dalam satu portal.' },
+    { src: '', title: 'Perpustakaan Mitra', text: 'Mitra Perpustakaan Nasional RI untuk layanan berkualitas.' },
   ];
   const [slide, setSlide] = useState(0);
   useEffect(() => {
@@ -68,7 +68,7 @@ export default function Login({ onLogin, onBackToSite }) {
           ))}
           <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(13,30,70,.35) 0%, rgba(13,30,70,.75) 100%)' }} />
           <div className="login-left-content" style={{ position: 'relative', zIndex: 2, padding: '48px 44px'}}>
-            <img src="/logo/Logo-Inlislite.png" alt="INLISLite" className="login-left-logo" style={{ filter: 'brightness(0) invert(1)' }} />
+            <img src="/logo/logo-inlislite-icon.png" alt="INLISLite" className="login-left-logo" style={{ filter: 'brightness(0) invert(1)' }} />
             <h1 className="login-left-title">{slides[slide].title}</h1>
             <p className="login-left-desc">{slides[slide].text}</p>
             <div className="d-flex gap-2 mt-3">
@@ -82,7 +82,7 @@ export default function Login({ onLogin, onBackToSite }) {
         <div className="login-split-right" style={{ background: "#1e40af" }}>
           <div className="login-card">
             <div className="login-logo">
-              <img src="/logo/Logo-Inlislite.png" alt="INLISLite" />
+              <img src="/logo/logo-inlislite-icon.png" alt="INLISLite" />
             </div>
 
             <h2 className="login-title">Login INLISLite</h2>

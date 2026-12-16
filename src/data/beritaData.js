@@ -113,23 +113,4 @@ export const newsData = [
       'https://placehold.co/600x400/d97706/ffffff?text=Perpusnas+3',
     ],
   },
-  {
-    id: 7,
-    slug: 'lorem-ipsum-berita',
-    title: 'Lorem Ipsum',
-    date: '05 Agu 2025',
-    author: 'admin',
-    image: 'https://placehold.co/800x450/6366f1/ffffff?text=Lorem+Ipsum',
-    thumbnail: 'https://placehold.co/600x400/3498db/ffffff?text=Lorem+Ipsum',
-    desc: 'Contoh berita pengujian tata letak dan tampilan halaman berita pada portal perpustakaan.',
-    kategori: 'Berita',
-    lokasi: 'Penajam',
-    p1: 'PENAJAM — Halaman ini merupakan contoh konten berita untuk pengujian tampilan daftar dan detail berita. Teks disusun agar struktur judul, metadata, isi, dan galeri dapat ditampilkan secara konsisten.',
-    p2: 'Pengelola dapat mengganti konten ini melalui fitur manajemen berita di backoffice. Pastikan judul, tanggal, ringkasan, dan isi berita diisi dengan informasi yang akurat sebelum dipublikasikan.',
-    galeri: [
-      'https://placehold.co/600x400/6366f1/ffffff?text=Contoh+1',
-      'https://placehold.co/600x400/4f46e5/ffffff?text=Contoh+2',
-      'https://placehold.co/600x400/818cf8/ffffff?text=Contoh+3',
-    ],
-  },
 ];
