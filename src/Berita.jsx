@@ -23,7 +23,7 @@ export default function Berita({ onPageChange }) {
         <div className="mb-4" style={{ maxWidth: '70ch' }}>
           <p
             className="fw-semibold mb-2"
-            style={{ color: '#0e7490', fontSize: '0.78rem', letterSpacing: '0.02em' }}
+            style={{ color: '#0e7490', fontSize: '1rem', letterSpacing: '0.02em' }}
           >
              Berita
           </p>
@@ -89,15 +89,15 @@ export default function Berita({ onPageChange }) {
                 {/* Card Body */}
                 <div className="card-body d-flex flex-column p-3">
                   {/* Date */}
-                  <div className="d-flex align-items-center gap-1 mb-2 text-muted" style={{ fontSize: '0.78rem' }}>
-                    <i className="fa-regular fa-calendar text-primary" style={{ fontSize: '0.75rem' }}></i>
+                  <div className="d-flex align-items-center gap-1 mb-2 text-muted" style={{ fontSize: '1rem' }}>
+                    <i className="fa-regular fa-calendar text-primary" style={{ fontSize: '1rem' }}></i>
                     {news.date}
                   </div>
 
-                  <h6 className="fw-semibold mb-2 lh-sm" style={{ color: '#1b3878', fontSize: '0.93rem' }}>
+                  <h6 className="fw-semibold mb-2 lh-sm" style={{ color: '#1b3878', fontSize: '1rem' }}>
                     {news.title}
                   </h6>
-                  <p className="text-muted small mb-3 flex-grow-1" style={{ fontSize: '0.82rem', lineHeight: '1.5' }}>
+                  <p className="text-muted mb-3 flex-grow-1" style={{ fontSize: '1rem', lineHeight: '1.5' }}>
                     {news.desc}
                   </p>
 
@@ -106,14 +106,14 @@ export default function Berita({ onPageChange }) {
                     className="d-flex justify-content-between align-items-center mt-auto pt-2 border-top"
                     style={{ borderColor: '#dee2e6' }}
                   >
-                    <span className="d-flex align-items-center gap-1 text-muted" style={{ fontSize: '0.78rem' }}>
-                      <i className="fa-solid fa-user text-primary" style={{ fontSize: '0.72rem' }}></i> {news.author}
+                    <span className="d-flex align-items-center gap-1 text-muted" style={{ fontSize: '1rem' }}>
+                      <i className="fa-solid fa-user text-primary" style={{ fontSize: '1rem' }}></i> {news.author}
                     </span>
                     <span
                       className="fw-semibold text-decoration-none"
-                      style={{ color: '#1b3878', fontSize: '0.78rem' }}
+                      style={{ color: '#1b3878', fontSize: '1rem' }}
                     >
-                      Selengkapnya <i className="fa-solid fa-arrow-right" style={{ fontSize: '0.7rem' }}></i>
+                      Selengkapnya <i className="fa-solid fa-arrow-right" style={{ fontSize: '1rem' }}></i>
                     </span>
                   </div>
                 </div>
@@ -135,19 +135,19 @@ export default function Berita({ onPageChange }) {
         >
           <button
             disabled
-            className="text-gray-400 bg-gray-100 px-3 py-1.5 rounded-lg text-sm cursor-not-allowed"
+            className="text-gray-400 bg-gray-100 px-3 py-1.5 rounded-lg text-base cursor-not-allowed"
             style={{ color: '#9ca3af', backgroundColor: '#f3f4f6', padding: '6px 12px', borderRadius: '8px', fontSize: '14px', cursor: 'not-allowed', border: 'none' }}
           >
             Prev
           </button>
           <button
-            className="bg-blue-900 text-white px-3.5 py-1.5 rounded-lg text-sm font-semibold shadow-sm"
+            className="bg-blue-900 text-white px-3.5 py-1.5 rounded-lg text-base font-semibold shadow-sm"
             style={{ backgroundColor: '#1e3a8a', color: '#ffffff', padding: '6px 14px', borderRadius: '8px', fontSize: '14px', fontWeight: 600, border: 'none', boxShadow: '0 1px 2px rgba(0,0,0,0.05)' }}
           >
             1
           </button>
           <button
-            className="text-gray-700 bg-white border border-gray-300 hover:bg-gray-50 px-3 py-1.5 rounded-lg text-sm font-medium"
+            className="text-gray-700 bg-white border border-gray-300 hover:bg-gray-50 px-3 py-1.5 rounded-lg text-base font-medium"
             style={{ color: '#374151', backgroundColor: '#ffffff', border: '1px solid #d1d5db', padding: '6px 12px', borderRadius: '8px', fontSize: '14px', fontWeight: 500 }}
           >
             Next

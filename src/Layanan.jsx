@@ -64,7 +64,7 @@ export default function Layanan({ onPageChange }) {
           <div className="col-lg-8" style={{ maxWidth: '70ch' }}>
             <p
               className="fw-semibold mb-2"
-              style={{ color: '#0e7490', fontSize: '0.78rem', letterSpacing: '0.02em' }}
+              style={{ color: '#0e7490', fontSize: '1rem', letterSpacing: '0.02em' }}
             >
               Layanan
             </p>
@@ -84,7 +84,7 @@ export default function Layanan({ onPageChange }) {
               className="d-flex align-items-center justify-content-lg-end gap-3 pt-3 pt-lg-0"
               style={{ borderTop: '1px solid #dee2e6' }}
             >
-              <span className="fw-semibold" style={{ color: '#495057', fontSize: '0.75rem', letterSpacing: '0.02em' }}>
+              <span className="fw-semibold" style={{ color: '#495057', fontSize: '1rem', letterSpacing: '0.02em' }}>
                 Tersedia
               </span>
               <strong style={{ color: '#1b3878' }}>{services.length} layanan</strong>
@@ -114,7 +114,7 @@ export default function Layanan({ onPageChange }) {
                   <h2 className="mb-2" style={{ color: '#1b3878', fontSize: '1.12rem' }}>
                     {service.title}
                   </h2>
-                  <p className="text-muted small flex-grow-1 mb-3">{service.desc}</p>
+                  <p className="text-muted flex-grow-1 mb-3">{service.desc}</p>
                   <span className="service-card-action">
                     {service.action} <i className="fa-solid fa-arrow-right" aria-hidden="true"></i>
                   </span>
@@ -128,12 +128,12 @@ export default function Layanan({ onPageChange }) {
           className="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-2 mt-4 pt-3"
           style={{ borderTop: '1px solid #dee2e6' }}
         >
-          <span className="small text-muted">
+          <span className="text-muted">
             Belum menemukan layanan yang Anda cari?
           </span>
           <a
             href="#kontak"
-            className="small fw-semibold text-decoration-none"
+            className="fw-semibold text-decoration-none"
             style={{ color: '#1b3878' }}
             onClick={(event) => {
               event.preventDefault();

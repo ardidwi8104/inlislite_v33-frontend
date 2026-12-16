@@ -128,19 +128,19 @@ export default function Perpanjangan() {
                     <td>
                       <div className="fw-semibold text-dark">{row.nama_peminjam || 'Peminjam'}</div>
                     </td>
-                    <td className="small text-muted">{row.no_anggota || '000000'}</td>
+                    <td className="text-muted">{row.no_anggota || '000000'}</td>
                     <td>
                       <div className="fw-semibold text-dark">{row.judul_penerbit}</div>
                     </td>
-                    <td className="small">{row.tgl_perpanjang}</td>
-                    <td className="small">{row.tgl_pinjam_tempo}</td>
+                    <td className="">{row.tgl_perpanjang}</td>
+                    <td className="">{row.tgl_pinjam_tempo}</td>
                     <td className="text-center">
                       <span className="badge bg-info-subtle text-info border">
                         {row.status}
                       </span>
                     </td>
-                    <td className="small text-muted">{row.lokasi}</td>
-                    <td className="small text-muted">{row.updated_date}</td>
+                    <td className="text-muted">{row.lokasi}</td>
+                    <td className="text-muted">{row.updated_date}</td>
                   </tr>
                 ))}
                 {paged.length === 0 && (

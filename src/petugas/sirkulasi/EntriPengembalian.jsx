@@ -161,7 +161,7 @@ export default function EntriPengembalian() {
                   <i className="fa-solid fa-barcode"></i>
                 </div>
                 <h6 className="fw-semibold text-dark mb-1">Scan atau Masukkan Barcode Buku</h6>
-                <p className="text-muted small mb-3">
+                <p className="text-muted mb-3">
                   Posisikan scanner pada barcode buku yang dikembalikan pemustaka.
                 </p>
 
@@ -200,7 +200,7 @@ export default function EntriPengembalian() {
                 </form>
 
                 {scannedItem && (
-                  <div className="text-start p-3 bg-light rounded border small">
+                  <div className="text-start p-3 bg-light rounded border">
                     <div className="fw-semibold text-primary mb-1">{scannedItem.judul}</div>
                     <div className="text-muted">Peminjam: <strong className="text-dark">{scannedItem.peminjam}</strong></div>
                     <div className="text-muted">Jatuh Tempo: <span className="badge bg-secondary">{scannedItem.jatuh_tempo}</span></div>
@@ -241,7 +241,7 @@ export default function EntriPengembalian() {
               </div>
               <div className="card-body p-0">
                 <div className="table-responsive">
-                  <table className="table table-bordered table-striped table-sm align-middle mb-0" style={{ fontSize: '0.8rem' }}>
+                  <table className="table table-bordered table-striped table-sm align-middle mb-0" style={{ fontSize: '1rem' }}>
                     <thead className="table-light">
                       <tr>
                         <th style={{ width: 30 }} className="text-center">No</th>
@@ -258,13 +258,13 @@ export default function EntriPengembalian() {
                             <div className="fw-semibold text-dark text-truncate" style={{ maxWidth: '180px' }}>
                               {h.judul}
                             </div>
-                            <span className="text-muted" style={{ fontSize: '0.75rem' }}>{h.peminjam}</span>
+                            <span className="text-muted" style={{ fontSize: '1rem' }}>{h.peminjam}</span>
                           </td>
                           <td>
                             <span className={`badge ${h.denda !== 'Rp 0' ? 'bg-danger' : 'bg-success-subtle text-success border'}`}>
                               {h.denda}
                             </span>
-                            <div className="text-muted" style={{ fontSize: '0.7rem' }}>{h.status}</div>
+                            <div className="text-muted" style={{ fontSize: '1rem' }}>{h.status}</div>
                           </td>
                         </tr>
                       ))}

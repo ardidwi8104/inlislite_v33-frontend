@@ -54,7 +54,7 @@ export default function TambahEditBanner({ show, editing, onClose, onSave }) {
       {form.file && (
         <div className="mb-3">
           <img src={form.file} alt="preview" className="w-100 rounded-3" style={{ maxHeight: 160, objectFit: 'cover' }} />
-          <div className="text-muted small mt-1">Ukuran terdeteksi: {form.width} × {form.height} px</div>
+          <div className="text-muted mt-1">Ukuran terdeteksi: {form.width} × {form.height} px</div>
         </div>
       )}
       <div className="mb-0">

@@ -39,7 +39,7 @@ export default function Galeri({ onPageChange }) {
         <div className="mb-4" style={{ maxWidth: '70ch' }}>
           <p
             className="fw-semibold mb-2"
-            style={{ color: '#0e7490', fontSize: '0.78rem', letterSpacing: '0.02em' }}
+            style={{ color: '#0e7490', fontSize: '1rem', letterSpacing: '0.02em' }}
           >
              Galeri
           </p>

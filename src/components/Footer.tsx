@@ -77,7 +77,7 @@ export default function Footer() {
                   <span className="contact-strong">Jam Operasional:</span>
                   <div>• Senin – Jumat: Pukul 08.00 – 19.00 WITA</div>
                   <div>• Sabtu – Minggu: Pukul 09.00 – 15.30 WITA</div>
-                  <div className="fst-italic mt-1" style={{ fontSize: '0.8rem' }}>
+                  <div className="fst-italic mt-1" style={{ fontSize: '1rem' }}>
                     *Perpustakaan tutup pada hari Libur Nasional dan Cuti Bersama.
                   </div>
                 </div>

@@ -144,7 +144,7 @@ export default function EntriPeminjaman() {
                   className={`p-2 rounded d-flex align-items-center justify-content-center gap-2 ${
                     step >= 1 ? 'bg-primary text-white fw-semibold' : 'bg-light text-muted'
                   }`}
-                  style={{ fontSize: '0.85rem' }}
+                  style={{ fontSize: '1rem' }}
                 >
                   <i className="fa-solid fa-id-card"></i> 1. Anggota
                 </div>
@@ -154,7 +154,7 @@ export default function EntriPeminjaman() {
                   className={`p-2 rounded d-flex align-items-center justify-content-center gap-2 ${
                     step >= 2 ? 'bg-primary text-white fw-semibold' : 'bg-light text-muted'
                   }`}
-                  style={{ fontSize: '0.85rem' }}
+                  style={{ fontSize: '1rem' }}
                 >
                   <i className="fa-solid fa-barcode"></i> 2. Scan Buku
                 </div>
@@ -164,7 +164,7 @@ export default function EntriPeminjaman() {
                   className={`p-2 rounded d-flex align-items-center justify-content-center gap-2 ${
                     step >= 3 ? 'bg-primary text-white fw-semibold' : 'bg-light text-muted'
                   }`}
-                  style={{ fontSize: '0.85rem' }}
+                  style={{ fontSize: '1rem' }}
                 >
                   <i className="fa-solid fa-circle-check"></i> 3. Konfirmasi
                 </div>
@@ -185,7 +185,7 @@ export default function EntriPeminjaman() {
               <h5 className="fw-semibold mb-1" style={{ color: '#1E293B' }}>
                 Masukkan Nomor Anggota
               </h5>
-              <p className="text-muted small mb-3">
+              <p className="text-muted mb-3">
                 Ketikkan No. Anggota atau scan barcode pada Kartu Tanda Anggota perpustakaan.
               </p>
 
@@ -218,7 +218,7 @@ export default function EntriPeminjaman() {
           <>
             <div className="card border shadow-sm mb-3">
               <div className="card-header bg-light py-2 d-flex align-items-center justify-content-between">
-                <span className="fw-semibold small text-dark">
+                <span className="fw-semibold text-dark">
                   <i className="fa-solid fa-user-check text-success me-2"></i> Data Anggota Peminjam
                 </span>
                 <button
@@ -229,7 +229,7 @@ export default function EntriPeminjaman() {
                   <i className="fa-solid fa-pen-to-square me-1"></i> Ganti Anggota
                 </button>
               </div>
-              <div className="card-body py-2 px-3 small">
+              <div className="card-body py-2 px-3">
                 <div className="row g-2">
                   <div className="col-md-3"><strong>No. Anggota:</strong> {anggotaData.no_anggota}</div>
                   <div className="col-md-3"><strong>Nama:</strong> {anggotaData.nama}</div>
@@ -245,7 +245,7 @@ export default function EntriPeminjaman() {
                   <i className="fa-solid fa-barcode me-2"></i> Scan Barcode Buku Koleksi
                 </span>
                 <div className="d-flex align-items-center gap-2">
-                  <span className="small text-white-50">Durasi:</span>
+                  <span className="text-white-50">Durasi:</span>
                   <select
                     className="form-select form-select-sm py-0 bg-secondary text-white border-0"
                     style={{ width: '110px' }}
@@ -303,9 +303,9 @@ export default function EntriPeminjaman() {
                         <tr key={b.id}>
                           <td className="text-center">{idx + 1}</td>
                           <td><span className="badge bg-light text-primary border font-monospace">{b.barcode}</span></td>
-                          <td className="fw-semibold text-dark">{b.judul} <span className="small text-muted">/ {b.pengarang}</span></td>
-                          <td className="small">{b.tgl_pinjam}</td>
-                          <td className="small text-danger fw-semibold">{b.jatuh_tempo}</td>
+                          <td className="fw-semibold text-dark">{b.judul} <span className="text-muted">/ {b.pengarang}</span></td>
+                          <td className="">{b.tgl_pinjam}</td>
+                          <td className="text-danger fw-semibold">{b.jatuh_tempo}</td>
                           <td className="text-center">
                             <button
                               type="button"
@@ -319,7 +319,7 @@ export default function EntriPeminjaman() {
                       ))}
                       {scannedBooks.length === 0 && (
                         <tr>
-                          <td colSpan={6} className="text-center text-muted py-3 small">
+                          <td colSpan={6} className="text-center text-muted py-3">
                             Belum ada buku yang di-scan. Silakan scan barcode buku di atas.
                           </td>
                         </tr>
@@ -353,7 +353,7 @@ export default function EntriPeminjaman() {
               <i className="fa-solid fa-circle-check"></i>
             </div>
             <h5 className="fw-semibold text-dark mb-1">Transaksi Peminjaman Berhasil!</h5>
-            <p className="text-muted small mb-3">
+            <p className="text-muted mb-3">
               Koleksi buku telah berhasil dipinjamkan ke <strong>{anggotaData?.nama}</strong> ({anggotaData?.no_anggota}).
             </p>
             <div className="d-flex justify-content-center gap-2 flex-wrap">
@@ -378,10 +378,10 @@ export default function EntriPeminjaman() {
         <div className="row g-3">
           <div className="col-md-4">
             <div className="p-3 bg-white rounded border shadow-sm h-100">
-              <h6 className="fw-semibold small text-primary mb-2">
+              <h6 className="fw-semibold text-primary mb-2">
                 <i className="fa-solid fa-list-check me-2"></i> Langkah-langkah Penggunaan
               </h6>
-              <ul className="small text-muted mb-0 ps-3">
+              <ul className="text-muted mb-0 ps-3">
                 <li>Masukkan nomor anggota atau scan kartu perpustakaan.</li>
                 <li>Pilih durasi masa pinjam buku yang diizinkan.</li>
                 <li>Scan satu per satu barcode buku fisik yang dipinjam.</li>
@@ -392,10 +392,10 @@ export default function EntriPeminjaman() {
 
           <div className="col-md-4">
             <div className="p-3 bg-white rounded border shadow-sm h-100">
-              <h6 className="fw-semibold small text-success mb-2">
+              <h6 className="fw-semibold text-success mb-2">
                 <i className="fa-solid fa-lightbulb me-2"></i> Tips Penggunaan
               </h6>
-              <ul className="small text-muted mb-0 ps-3">
+              <ul className="text-muted mb-0 ps-3">
                 <li>Gunakan barcode scanner USB untuk mempercepat input.</li>
                 <li>Pastikan kondisi fisik buku layak sebelum diserahkan.</li>
                 <li>Periksa tanggal jatuh tempo agar terhindar dari denda.</li>
@@ -405,10 +405,10 @@ export default function EntriPeminjaman() {
 
           <div className="col-md-4">
             <div className="p-3 bg-white rounded border shadow-sm h-100">
-              <h6 className="fw-semibold small text-warning mb-2">
+              <h6 className="fw-semibold text-warning mb-2">
                 <i className="fa-solid fa-triangle-exclamation me-2"></i> Perhatian
               </h6>
-              <ul className="small text-muted mb-0 ps-3">
+              <ul className="text-muted mb-0 ps-3">
                 <li>Anggota dengan status dibekukan tidak dapat meminjam.</li>
                 <li>Koleksi bertanda "Referensi/Tandon" tidak boleh dipinjam keluar.</li>
                 <li>Maksimal pinjaman sesuai kebijakan hak akses anggota.</li>

@@ -80,7 +80,7 @@ export default function PetugasTable() {
             <button type="button" className="berita-btn-add" onClick={openAdd}><i className="fa-solid fa-plus" aria-hidden="true"></i> Tambah Petugas</button>
           </div>
         <div className="bo-panel-body">
-          {error && <div className="alert alert-danger py-2 small mb-3">{error}</div>}
+          {error && <div className="alert alert-danger py-2 mb-3">{error}</div>}
 
           <div className="berita-controls">
             <label className="berita-entries">
@@ -116,7 +116,7 @@ export default function PetugasTable() {
                     <td className="text-center fw-semibold">{startIdx + idx + 1}</td>
                     <td><span className="fw-semibold text-dark">{row.username}</span></td>
                     <td>{row.name}</td>
-                    <td><span className="text-muted small">{row.password}</span></td>
+                    <td><span className="text-muted">{row.password}</span></td>
                     <td className="text-center">
                       <span className="bo-tag bo-tag--active">{row.status}</span>
                     </td>
@@ -142,7 +142,7 @@ export default function PetugasTable() {
           </div>
 
           <div className="berita-footer">
-            <span className="small text-muted">Showing {filtered.length === 0 ? 0 : startIdx + 1} to {Math.min(startIdx + entries, filtered.length)} of {filtered.length} entries</span>
+            <span className="text-muted">Showing {filtered.length === 0 ? 0 : startIdx + 1} to {Math.min(startIdx + entries, filtered.length)} of {filtered.length} entries</span>
             <nav className="berita-pagination" aria-label="Navigasi halaman">
               <button type="button" disabled={safePage <= 1} onClick={() => setPage(1)} title="Halaman pertama" aria-label="Halaman pertama"><i className="fa-solid fa-angles-left" aria-hidden="true"></i></button>
               <button type="button" disabled={safePage <= 1} onClick={() => setPage(safePage - 1)} title="Sebelumnya" aria-label="Sebelumnya"><i className="fa-solid fa-angle-left" aria-hidden="true"></i></button>

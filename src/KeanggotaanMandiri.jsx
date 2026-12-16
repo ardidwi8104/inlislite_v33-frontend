@@ -113,7 +113,7 @@ export default function KeanggotaanMandiri() {
       <div className="container-fluid" style={{ maxWidth: '1200px' }}>
         
         <div className="mb-4 mb-lg-5" style={{ maxWidth: '70ch' }}>
-          <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '0.78rem', letterSpacing: '0.02em' }}>
+          <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '1rem', letterSpacing: '0.02em' }}>
                          Keanggotaan Mandiri
           </p>
           <h1 className="mb-2" style={{ color: '#1b3878', fontSize: 'clamp(1.9rem, 3.2vw, 2.6rem)', lineHeight: 1.06 }}>
@@ -274,7 +274,7 @@ export default function KeanggotaanMandiri() {
 
                 <div className="row g-3 align-items-start">
                   <div className="col-12 col-md-6 col-xl-3">
-                    <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                    <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                       No. Identitas <span style={{ color: '#EF4444' }}>*</span>
                     </label>
                     <div className="input-group">
@@ -291,13 +291,13 @@ export default function KeanggotaanMandiri() {
                         required
                       />
                     </div>
-                    <span className="form-text" style={{ fontSize: '0.8rem', color: '#64748B' }}>
+                    <span className="form-text" style={{ fontSize: '1rem', color: '#64748B' }}>
                       Akan digunakan sebagai Nomor Anggota
                     </span>
                   </div>
 
                   <div className="col-12 col-md-6 col-xl-3">
-                    <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                    <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                       Jenis Identitas <span style={{ color: '#EF4444' }}>*</span>
                     </label>
                     <select
@@ -315,7 +315,7 @@ export default function KeanggotaanMandiri() {
                   </div>
 
                   <div className="col-12 col-md-6 col-xl-3">
-                    <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                    <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                       Email <span style={{ color: '#EF4444' }}>*</span>
                     </label>
                     <div className="input-group">
@@ -332,13 +332,13 @@ export default function KeanggotaanMandiri() {
                         required
                       />
                     </div>
-                    <span className="form-text" style={{ fontSize: '0.8rem', color: '#64748B' }}>
+                    <span className="form-text" style={{ fontSize: '1rem', color: '#64748B' }}>
                       Email aktif untuk menerima notifikasi pendaftaran
                     </span>
                   </div>
 
                   <div className="col-12 col-md-6 col-xl-3">
-                    <label className="form-label small fw-semibold d-none d-xl-block" style={{ color: '#1E293B' }}>&nbsp;</label>
+                    <label className="form-label fw-semibold d-none d-xl-block" style={{ color: '#1E293B' }}>&nbsp;</label>
                     <button
                       type="button"
                       className="btn fw-semibold w-100 d-inline-flex align-items-center justify-content-center gap-2 py-2"
@@ -373,7 +373,7 @@ export default function KeanggotaanMandiri() {
                 <div className="row g-3">
                   {/* Baris 1: Nama Lengkap & No. HP */}
                   <div className="col-md-6">
-                    <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                    <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                       Nama Lengkap <span style={{ color: '#EF4444' }}>*</span>
                     </label>
                     <div className="input-group">
@@ -393,7 +393,7 @@ export default function KeanggotaanMandiri() {
                   </div>
 
                   <div className="col-md-6">
-                    <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                    <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                       No. HP <span style={{ color: '#EF4444' }}>*</span>
                     </label>
                     <div className="input-group">
@@ -414,7 +414,7 @@ export default function KeanggotaanMandiri() {
 
                   {/* Baris 2: Tempat Lahir, Tanggal Lahir, Jenis Kelamin */}
                   <div className="col-md-4">
-                    <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                    <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                       Tempat Lahir <span style={{ color: '#EF4444' }}>*</span>
                     </label>
                     <input
@@ -429,7 +429,7 @@ export default function KeanggotaanMandiri() {
                   </div>
 
                   <div className="col-md-4">
-                    <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                    <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                       Tanggal Lahir <span style={{ color: '#EF4444' }}>*</span>
                     </label>
                     <div className="input-group">
@@ -449,7 +449,7 @@ export default function KeanggotaanMandiri() {
                   </div>
 
                   <div className="col-md-4">
-                    <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                    <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                       Jenis Kelamin <span style={{ color: '#EF4444' }}>*</span>
                     </label>
                     <select
@@ -483,7 +483,7 @@ export default function KeanggotaanMandiri() {
 
                 <div className="p-4 rounded-3 border" style={{ backgroundColor: '#F8FAFC' }}>
                   <div className="mb-3">
-                    <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                    <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                       Alamat Lengkap <span style={{ color: '#EF4444' }}>*</span>
                     </label>
                     <textarea
@@ -499,7 +499,7 @@ export default function KeanggotaanMandiri() {
 
                   <div className="row g-3">
                     <div className="col-md-3">
-                      <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                      <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                         Provinsi <span style={{ color: '#EF4444' }}>*</span>
                       </label>
                       <select
@@ -517,7 +517,7 @@ export default function KeanggotaanMandiri() {
                     </div>
 
                     <div className="col-md-3">
-                      <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                      <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                         Kota <span style={{ color: '#EF4444' }}>*</span>
                       </label>
                       <select
@@ -534,7 +534,7 @@ export default function KeanggotaanMandiri() {
                     </div>
 
                     <div className="col-md-3">
-                      <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                      <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                         Kecamatan <span style={{ color: '#EF4444' }}>*</span>
                       </label>
                       <select
@@ -552,7 +552,7 @@ export default function KeanggotaanMandiri() {
                     </div>
 
                     <div className="col-md-3">
-                      <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                      <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                         Kelurahan <span style={{ color: '#EF4444' }}>*</span>
                       </label>
                       <select
@@ -596,7 +596,7 @@ export default function KeanggotaanMandiri() {
                       checked={samaAlamat}
                       onChange={handleSamaAlamatChange}
                     />
-                    <label className="form-check-label fw-semibold small" htmlFor="checkSamaAlamat" style={{ color: '#1E293B' }}>
+                    <label className="form-check-label fw-semibold" htmlFor="checkSamaAlamat" style={{ color: '#1E293B' }}>
                       Alamat saat ini sama dengan alamat identitas
                     </label>
                   </div>
@@ -604,7 +604,7 @@ export default function KeanggotaanMandiri() {
 
                 <div className="p-4 rounded-3 border" style={{ backgroundColor: '#F8FAFC' }}>
                   <div className="mb-3">
-                    <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                    <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                       Alamat Lengkap <span style={{ color: '#EF4444' }}>*</span>
                     </label>
                     <textarea
@@ -621,7 +621,7 @@ export default function KeanggotaanMandiri() {
 
                   <div className="row g-3">
                     <div className="col-md-3">
-                      <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                      <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                         Provinsi <span style={{ color: '#EF4444' }}>*</span>
                       </label>
                       <select
@@ -639,7 +639,7 @@ export default function KeanggotaanMandiri() {
                     </div>
 
                     <div className="col-md-3">
-                      <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                      <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                         Kota <span style={{ color: '#EF4444' }}>*</span>
                       </label>
                       <select
@@ -657,7 +657,7 @@ export default function KeanggotaanMandiri() {
                     </div>
 
                     <div className="col-md-3">
-                      <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                      <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                         Kecamatan <span style={{ color: '#EF4444' }}>*</span>
                       </label>
                       <select
@@ -676,7 +676,7 @@ export default function KeanggotaanMandiri() {
                     </div>
 
                     <div className="col-md-3">
-                      <label className="form-label small fw-semibold" style={{ color: '#1E293B' }}>
+                      <label className="form-label fw-semibold" style={{ color: '#1E293B' }}>
                         Kelurahan <span style={{ color: '#EF4444' }}>*</span>
                       </label>
                       <select
@@ -721,7 +721,7 @@ export default function KeanggotaanMandiri() {
                       onChange={(e) => setPernyataan(e.target.checked)}
                       required
                     />
-                    <label className="form-check-label fw-semibold small" htmlFor="checkPernyataan" style={{ color: '#1E293B' }}>
+                    <label className="form-check-label fw-semibold" htmlFor="checkPernyataan" style={{ color: '#1E293B' }}>
                       <i className="fa-solid fa-circle-check text-primary me-1"></i> Saya menyatakan bahwa data yang diisi adalah benar dan dapat dipertanggungjawabkan
                     </label>
                   </div>

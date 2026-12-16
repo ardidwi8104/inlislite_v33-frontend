@@ -25,7 +25,7 @@ const STATUS_CONFIG = {
 function StatusBadge({ status }) {
   const config = STATUS_CONFIG[status] || { className: 'bg-secondary text-white', icon: 'fa-circle-info', text: status };
   return (
-    <span className={`badge ${config.className} px-2 py-1`} style={{ fontSize: '0.72rem' }}>
+    <span className={`badge ${config.className} px-2 py-1`} style={{ fontSize: '1rem' }}>
       <i className={`fa-solid ${config.icon} me-1`}></i>
       {config.text}
     </span>
@@ -35,7 +35,7 @@ function StatusBadge({ status }) {
 function DataLine({ label, value }) {
   return (
     <div className="mb-2">
-      <div className="text-muted small">{label}</div>
+      <div className="text-muted">{label}</div>
       <div className="fw-semibold text-dark">{value || '-'}</div>
     </div>
   );
@@ -46,7 +46,7 @@ function AddressBlock({ title, address }) {
   const parts = [address.alamatLengkap, address.kelurahan, address.kecamatan, address.kota, address.provinsi].filter(Boolean);
   return (
     <div className="mb-3">
-      <div className="text-muted small">{title}</div>
+      <div className="text-muted">{title}</div>
       <div className="fw-semibold text-dark">{parts.join(', ')}</div>
     </div>
   );
@@ -60,27 +60,27 @@ function MemberCardPreview({ member }) {
     >
       <div className="d-flex justify-content-between align-items-start gap-2">
         <div>
-          <div className="fw-semibold" style={{ fontSize: '0.95rem' }}>
+          <div className="fw-semibold" style={{ fontSize: '1rem' }}>
             KARTU ANGGOTA PERPUSTAKAAN
           </div>
-          <div className="small text-white-50">Perpustakaan Mitra - INLISLite</div>
+          <div className="text-white-50">Perpustakaan Mitra - INLISLite</div>
         </div>
         <i className="fa-solid fa-book-open-reader fa-lg opacity-75"></i>
       </div>
       <div className="row g-2 mt-2 align-items-end">
         <div className="col-7">
-          <div className="text-white-50" style={{ fontSize: '0.875rem' }}>
+          <div className="text-white-50" style={{ fontSize: '1rem' }}>
             NAMA ANGGOTA
           </div>
           <div className="fw-semibold text-truncate">{member.name}</div>
-          <div className="text-white-50 mt-2" style={{ fontSize: '0.875rem' }}>
+          <div className="text-white-50 mt-2" style={{ fontSize: '1rem' }}>
             NO. ANGGOTA
           </div>
-          <div className="fw-semibold font-monospace small">{member.memberNo}</div>
-          <div className="text-white-50 mt-2" style={{ fontSize: '0.875rem' }}>
+          <div className="fw-semibold font-monospace">{member.memberNo}</div>
+          <div className="text-white-50 mt-2" style={{ fontSize: '1rem' }}>
             BERLAKU S.D.
           </div>
-          <div className="fw-semibold small">
+          <div className="fw-semibold">
             {member.validUntil ? formatDateID(new Date(member.validUntil).toISOString().slice(0, 10)) : '-'}
           </div>
         </div>
@@ -264,11 +264,11 @@ export default function KeanggotaanValidation({ role = 'petugas', initialStatus 
                 Cari Pendaftaran
               </button>
             </div>
-            <div className="small text-muted mt-2">
+            <div className="text-muted mt-2">
               Gunakan scanner barcode (mode keyboard) atau ketik kode pendaftaran, nomor identitas, atau nomor anggota.
             </div>
             {searchError && (
-              <div className="alert alert-danger small mt-3 mb-0" role="alert">
+              <div className="alert alert-danger mt-3 mb-0" role="alert">
                 <i className="fa-solid fa-circle-exclamation me-2"></i>
                 {searchError}
               </div>
@@ -285,7 +285,7 @@ export default function KeanggotaanValidation({ role = 'petugas', initialStatus 
                 <i className="fa-solid fa-list-check me-2 text-primary"></i>
                 Daftar Pendaftaran Anggota
               </h6>
-              <div className="small text-muted">Validasi data pendaftar sebelum menerbitkan kartu anggota.</div>
+              <div className="text-muted">Validasi data pendaftar sebelum menerbitkan kartu anggota.</div>
             </div>
             <div className="d-flex flex-wrap gap-2">
               <input
@@ -314,7 +314,7 @@ export default function KeanggotaanValidation({ role = 'petugas', initialStatus 
           </div>
 
           {appliedQuery && (
-            <div className="alert alert-info py-2 px-3 small d-flex justify-content-between align-items-center">
+            <div className="alert alert-info py-2 px-3 d-flex justify-content-between align-items-center">
               <span>
                 Filter pencarian: <strong>{appliedQuery}</strong>
               </span>
@@ -332,7 +332,7 @@ export default function KeanggotaanValidation({ role = 'petugas', initialStatus 
           )}
 
           <div className="table-responsive">
-            <table className="table table-hover align-middle mb-0" style={{ fontSize: '0.85rem' }}>
+            <table className="table table-hover align-middle mb-0" style={{ fontSize: '1rem' }}>
               <thead className="table-light">
                 <tr>
                   <th>Kode Pendaftaran</th>
@@ -359,24 +359,24 @@ export default function KeanggotaanValidation({ role = 'petugas', initialStatus 
                         <div className="fw-semibold font-monospace" style={{ color: '#0e7490' }}>
                           {member.registrationCode}
                         </div>
-                        <div className="small text-muted font-monospace">{member.barcode}</div>
+                        <div className="text-muted font-monospace">{member.barcode}</div>
                       </td>
                       <td>
                         <div className="fw-semibold">{member.name}</div>
-                        <div className="small text-muted">{member.email || member.phone || '-'}</div>
+                        <div className="text-muted">{member.email || member.phone || '-'}</div>
                       </td>
                       <td>
                         <div>{member.identityType}</div>
-                        <div className="small text-muted font-monospace">{member.identityNo}</div>
+                        <div className="text-muted font-monospace">{member.identityNo}</div>
                       </td>
                       <td>
                         <div>{formatDateID(String(member.submittedAt).slice(0, 10))}</div>
-                        <div className="small text-muted">{formatDateTimeID(member.submittedAt)}</div>
+                        <div className="text-muted">{formatDateTimeID(member.submittedAt)}</div>
                       </td>
                       <td>
                         <StatusBadge status={member.status} />
                       </td>
-                      <td className="font-monospace small">{member.memberNo || '-'}</td>
+                      <td className="font-monospace">{member.memberNo || '-'}</td>
                       <td className="text-center">
                         <div className="d-inline-flex gap-1">
                           <button type="button" className="btn btn-sm btn-primary" onClick={() => openDetail(member)} title="Periksa data / kartu anggota">
@@ -484,7 +484,7 @@ export default function KeanggotaanValidation({ role = 'petugas', initialStatus 
             {selectedMember.status === 'active' && (
               <div className="mb-4">
                 <MemberCardPreview member={selectedMember} />
-                <div className="small text-muted mt-2">
+                <div className="text-muted mt-2">
                   Pratinjau kartu. Klik "Cetak Kartu Anggota PDF" untuk mengunduh kartu ukuran standar (85,6 x 54 mm).
                 </div>
               </div>
@@ -517,10 +517,10 @@ export default function KeanggotaanValidation({ role = 'petugas', initialStatus 
             {selectedMember.status === 'pending' && (
               <>
                 <div className="border rounded-3 p-3 mt-3" style={{ borderColor: '#DBEAFE' }}>
-                  <div className="fw-semibold small mb-2" style={{ color: '#1b3878' }}>
+                  <div className="fw-semibold mb-2" style={{ color: '#1b3878' }}>
                     <i className="fa-solid fa-user-shield me-1"></i> Petugas yang memverifikasi
                   </div>
-                  <div className="row g-2 small">
+                  <div className="row g-2">
                     <div className="col-sm-6">
                       <span className="text-muted">Nama: </span>
                       <span className="fw-semibold">{officer.name}</span>
@@ -542,7 +542,7 @@ export default function KeanggotaanValidation({ role = 'petugas', initialStatus 
 
                 {rejectMode && (
                   <div className="mt-3">
-                    <label className="form-label small fw-semibold text-danger">Alasan penolakan *</label>
+                    <label className="form-label fw-semibold text-danger">Alasan penolakan *</label>
                     <textarea
                       className="form-control"
                       rows="2"
@@ -559,7 +559,7 @@ export default function KeanggotaanValidation({ role = 'petugas', initialStatus 
             )}
 
             {selectedMember.verification && (
-              <div className="alert alert-success small mt-3 mb-0">
+              <div className="alert alert-success mt-3 mb-0">
                 <div className="fw-semibold mb-1">
                   <i className="fa-solid fa-user-check me-1"></i>
                   {selectedMember.status === 'rejected' ? 'Ditolak oleh' : 'Diverifikasi oleh'}
@@ -577,7 +577,7 @@ export default function KeanggotaanValidation({ role = 'petugas', initialStatus 
             )}
 
             {selectedMember.status === 'active' && selectedMember.cardPrintedAt && (
-              <div className="small text-muted mt-2">
+              <div className="text-muted mt-2">
                 <i className="fa-solid fa-print me-1"></i>
                 Kartu terakhir dicetak: {formatDateTimeID(selectedMember.cardPrintedAt)}
               </div>

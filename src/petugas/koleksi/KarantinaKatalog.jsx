@@ -183,13 +183,13 @@ export default function KarantinaKatalog() {
                   </td>
                   <td>
                     <div className="fw-semibold text-dark">{row.judul}</div>
-                    <span className="badge bg-warning text-dark mt-1" style={{ fontSize: '0.7rem' }}>
+                    <span className="badge bg-warning text-dark mt-1" style={{ fontSize: '1rem' }}>
                       <i className="fa-solid fa-triangle-exclamation me-1"></i>Dalam Karantina
                     </span>
                   </td>
-                  <td className="small text-muted">{row.edisi || '-'}</td>
-                  <td className="small">{row.publisher || '-'}</td>
-                  <td className="small text-muted">{row.deskripsi_fisik || '-'}</td>
+                  <td className="text-muted">{row.edisi || '-'}</td>
+                  <td className="">{row.publisher || '-'}</td>
+                  <td className="text-muted">{row.deskripsi_fisik || '-'}</td>
                   <td>
                     <span className="badge bg-secondary-subtle text-secondary border font-monospace">
                       {row.no_panggil || '-'}

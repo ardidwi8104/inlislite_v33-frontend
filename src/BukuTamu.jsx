@@ -59,7 +59,7 @@ function RequiredMark() {
 function FieldError({ message }) {
   if (!message) return null;
   return (
-    <div className="text-danger small mt-1">
+    <div className="text-danger mt-1">
       <i className="fa-solid fa-circle-exclamation me-1"></i>
       {message}
     </div>
@@ -287,7 +287,7 @@ export default function BukuTamu() {
           <div className="p-4 p-md-5 pb-4">
             {/* Judul & Subjudul */}
             <div className="mb-1" style={{ maxWidth: '70ch' }}>
-              <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '0.78rem', letterSpacing: '0.02em' }}>
+              <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '1rem', letterSpacing: '0.02em' }}>
                 Buku Tamu
               </p>
               <h1 className="mb-2" style={{ color: '#1b3878', fontSize: 'clamp(1.9rem, 3.2vw, 2.6rem)', lineHeight: 1.06 }}>
@@ -304,7 +304,7 @@ export default function BukuTamu() {
             <span className="fw-semibold fs-5">
               Total Kunjungan Hari ini {totalToday}
             </span>
-            <span className="badge bg-white text-dark small px-3 py-1.5 rounded-pill fw-semibold">
+            <span className="badge bg-white text-dark px-3 py-1.5 rounded-pill fw-semibold">
               Terverifikasi
             </span>
           </div>
@@ -358,7 +358,7 @@ export default function BukuTamu() {
                     </button>
                   </div>
                   {memberError && (
-                    <div className="alert alert-danger small mt-3 mb-0" role="alert">
+                    <div className="alert alert-danger mt-3 mb-0" role="alert">
                       <i className="fa-solid fa-circle-exclamation me-2"></i>
                       {memberError}
                     </div>
@@ -382,12 +382,12 @@ export default function BukuTamu() {
                             <div className="fw-semibold fs-5" style={{ color: PRIMARY }}>
                               {foundMember.name}
                             </div>
-                            <div className="small text-muted">Anggota aktif</div>
+                            <div className="text-muted">Anggota aktif</div>
                           </div>
                         </div>
                         <span className="badge bg-success px-3 py-2">AKTIF</span>
                       </div>
-                      <div className="row g-3 small">
+                      <div className="row g-3">
                         <div className="col-sm-6">
                           <div className="text-muted">Nomor Anggota</div>
                           <div className="fw-semibold font-monospace">{foundMember.memberNo}</div>
@@ -452,7 +452,7 @@ export default function BukuTamu() {
                       >
                         <i className="fa-solid fa-book-open"></i> Simpan Buku Tamu
                       </button>
-                      <p className="small text-muted mt-3 mb-0">
+                      <p className="text-muted mt-3 mb-0">
                         Data kunjungan baru akan tercatat sebagai kunjungan setelah diverifikasi petugas.
                       </p>
                     </div>
@@ -635,7 +635,7 @@ export default function BukuTamu() {
                   >
                     <i className="fa-solid fa-book-open"></i> Simpan Buku Tamu
                   </button>
-                  <p className="small text-muted mt-3 mb-0">
+                  <p className="text-muted mt-3 mb-0">
                     Setelah tersimpan, Anda akan menerima kode booking 6 digit. Tunjukkan kode tersebut kepada petugas untuk
                     diverifikasi agar menjadi data kunjungan.
                   </p>
@@ -936,7 +936,7 @@ export default function BukuTamu() {
                   >
                     <i className="fa-solid fa-book-open"></i> Simpan Buku Tamu Rombongan
                   </button>
-                  <p className="small text-muted mt-3 mb-0">
+                  <p className="text-muted mt-3 mb-0">
                     Setelah tersimpan, Anda akan menerima kode booking 6 digit untuk diverifikasi petugas.
                   </p>
                 </div>

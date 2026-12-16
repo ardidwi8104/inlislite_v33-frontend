@@ -78,7 +78,7 @@ export default function PetugasBukuTamu() {
         <div className="bo-panel-body">
           <form className="row g-2 align-items-end" onSubmit={handleFind}>
             <div className="col-12 col-md-6 col-lg-5">
-              <label htmlFor="visit-code" className="form-label small fw-semibold">Kode booking / barcode</label>
+              <label htmlFor="visit-code" className="form-label fw-semibold">Kode booking / barcode</label>
               <input
                 id="visit-code"
                 className="form-control"
@@ -100,7 +100,7 @@ export default function PetugasBukuTamu() {
 
           {found ? (
             <div className="border rounded-3 p-3 mt-3 bg-light">
-              <div className="row g-2 small">
+              <div className="row g-2">
                 <div className="col-sm-6"><span className="text-muted">Nama:</span> <strong>{found.name || found.visitorName}</strong></div>
                 <div className="col-sm-6"><span className="text-muted">Status:</span>{' '}
                   <span className={`badge ${STATUS[found.status]?.cls || 'bg-secondary text-white'}`}>{STATUS[found.status]?.label || found.status}</span>
@@ -130,7 +130,7 @@ export default function PetugasBukuTamu() {
         </div>
         <div className="bo-panel-body">
           <div className="table-responsive">
-            <table className="table table-hover align-middle mb-0" style={{ fontSize: '0.85rem' }}>
+            <table className="table table-hover align-middle mb-0" style={{ fontSize: '1rem' }}>
               <thead className="table-light">
                 <tr>
                   <th style={{ width: '50px' }}>No.</th>

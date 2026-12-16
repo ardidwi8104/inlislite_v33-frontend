@@ -78,24 +78,24 @@ export default function PerpanjanganAnggota() {
         footer={<><button type="button" className="btn btn-light border fw-semibold" onClick={() => setShow(false)}>Batal</button><button type="submit" form="ext-form" className="btn btn-primary fw-semibold"><i className="fa-solid fa-save me-1"></i>Simpan</button></>}>
         <form id="ext-form" onSubmit={submit} className="row g-3">
           <div className="col-12">
-            <label className="form-label fw-semibold small">Anggota *</label>
+            <label className="form-label fw-semibold">Anggota *</label>
             <select className="form-select" value={form.anggotaId} onChange={(e) => setForm({ ...form, anggotaId: e.target.value })} required>
               <option value="">Pilih anggota...</option>
               {anggota.map((a) => <option key={a.id} value={a.id}>{a.nama} — {a.noAnggota}</option>)}
             </select>
           </div>
           <div className="col-12">
-            <label className="form-label fw-semibold small">Keterangan</label>
+            <label className="form-label fw-semibold">Keterangan</label>
             <input className="form-control" value={form.keterangan} onChange={(e) => setForm({ ...form, keterangan: e.target.value })} placeholder="Perpanjangan masa berlaku" />
           </div>
           <div className="col-md-6">
-            <label className="form-label fw-semibold small">Biaya</label>
+            <label className="form-label fw-semibold">Biaya</label>
             <input type="number" className="form-control" value={form.biaya} onChange={(e) => setForm({ ...form, biaya: e.target.value })} placeholder="0" />
           </div>
           <div className="col-md-6 d-flex align-items-end">
             <div className="form-check mb-2">
               <input id="lunas" type="checkbox" className="form-check-input" checked={form.lunas} onChange={(e) => setForm({ ...form, lunas: e.target.checked })} />
-              <label htmlFor="lunas" className="form-check-label small fw-semibold">Lunas</label>
+              <label htmlFor="lunas" className="form-check-label fw-semibold">Lunas</label>
             </div>
           </div>
         </form>

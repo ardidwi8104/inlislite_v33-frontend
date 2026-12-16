@@ -21,7 +21,7 @@ export default function Kontak() {
           <div className="mb-4" style={{ maxWidth: '70ch' }}>
             <p
               className="fw-semibold mb-2"
-              style={{ color: ACCENT, fontSize: '0.78rem', letterSpacing: '0.02em' }}
+              style={{ color: ACCENT, fontSize: '1rem', letterSpacing: '0.02em' }}
             >
               Kontak
             </p>
@@ -98,7 +98,7 @@ export default function Kontak() {
                         </span>
                         <div>
                           <h3 className="h6 fw-semibold mb-1" style={{ color: '#111827' }}>Layanan Pengaduan Official</h3>
-                          <p className="text-muted small mb-1">Kirim laporan atau aspirasi Anda melalui SP4N-LAPOR!:</p>
+                          <p className="text-muted mb-1">Kirim laporan atau aspirasi Anda melalui SP4N-LAPOR!:</p>
                           <a
                             href="https://www.lapor.go.id/instansi/dinas-perpustakaan-dan-arsip-kabupaten-penajam-paser-utara/done"
                             target="_blank"
@@ -107,7 +107,7 @@ export default function Kontak() {
                             style={{ color: '#dc2626' }}
                           >
                             Portal SP4N-LAPOR! Dispusip PPU
-                            <i className="fa-solid fa-arrow-up-right-from-square small" aria-hidden="true"></i>
+                            <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                           </a>
                         </div>
                       </div>
@@ -115,7 +115,7 @@ export default function Kontak() {
                   </div>
 
                   <div className="mt-4 pt-4 border-top">
-                    <p className="small text-muted mb-0 d-flex align-items-center gap-2">
+                    <p className="text-muted mb-0 d-flex align-items-center gap-2">
                       <i className="fa-solid fa-clock text-secondary" aria-hidden="true"></i>
                       <span>Jam Pelayanan: Senin - Jumat (08.00 - 16.00 WITA)</span>
                     </p>

@@ -167,11 +167,11 @@ export default function CaptchaField({
             className="d-flex align-items-center justify-content-between gap-2 mt-2"
             style={{ maxWidth: '300px' }}
           >
-            <span style={{ color: '#495057', fontSize: '0.72rem' }}>Klik gambar untuk ganti kode.</span>
+            <span style={{ color: '#495057', fontSize: '1rem' }}>Klik gambar untuk ganti kode.</span>
             <button
               type="button"
               className="btn btn-sm btn-link p-0 text-decoration-none d-inline-flex align-items-center gap-1"
-              style={{ color: accent, fontSize: '0.75rem' }}
+              style={{ color: accent, fontSize: '1rem' }}
               onClick={onRefresh}
               title="Muat ulang CAPTCHA"
             >

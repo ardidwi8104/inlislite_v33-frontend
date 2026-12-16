@@ -30,7 +30,7 @@ export default function Home({ onPageChange }) {
             <span className="visually-hidden">Previous</span>
           </button>
           <button className="carousel-control-next" type="button" data-bs-target="#homeBanner" data-bs-slide="next">
-            <span className="carousel-control-next-icon p-4 " aria-hidden="true"></span>
+            <span className="carousel-control-next-icon p-4" aria-hidden="true"></span>
             <span className="visually-hidden">Next</span>
           </button>
         </div>
@@ -42,11 +42,11 @@ export default function Home({ onPageChange }) {
                   <span className="input-group-text bg-light border-0 text-muted ps-3 rounded-start-3">
                     <i className="fa-solid fa-search"></i>
                   </span>
-                  <input type="text" className="form-control border-0 bg-light py-2 text-secondary shadow-none rounded-end-3" placeholder="Cari judul buku, penulis, pengarang, atau subjek..." aria-label="Cari buku" style={{ fontSize: '0.95rem' }} />
+                  <input type="text" className="form-control border-0 bg-light py-2 text-secondary shadow-none rounded-end-3" placeholder="Cari judul buku, penulis, pengarang, atau subjek..." aria-label="Cari buku" style={{ fontSize: '1rem' }} />
                 </div>
               </div>
               <div className="col-auto">
-                <button type="submit" className="btn text-white px-4 py-2 rounded-3 fw-semibold d-flex align-items-center gap-2" style={{ backgroundColor: '#1E3A8A', borderColor: '#1E3A8A', fontSize: '0.95rem' }}>
+                <button type="submit" className="btn text-white px-4 py-2 rounded-3 fw-semibold d-flex align-items-center gap-2" style={{ backgroundColor: '#1E3A8A', borderColor: '#1E3A8A', fontSize: '1rem' }}>
                   <i className="fa-solid fa-search"></i>
                   <span>Cari Buku</span>
                 </button>
@@ -68,7 +68,7 @@ export default function Home({ onPageChange }) {
               <div className="bg-white rounded-4 shadow-sm p-3 text-center h-100" style={{  }}>
                 <i className={`${s.icon} mb-2`} style={{ fontSize: '2rem', color: s.color }}></i>
                 <div className="fw-semibold" style={{ fontSize: '1.6rem', color: '#1E3A8A' }}>{s.value}</div>
-                <div className="text-muted" style={{ fontSize: '.8rem', letterSpacing: '.02em' }}>{s.label}</div>
+                <div className="text-muted" style={{ fontSize: '1rem', letterSpacing: '.02em' }}>{s.label}</div>
               </div>
             </div>
           ))}
@@ -82,7 +82,7 @@ export default function Home({ onPageChange }) {
 
       <section className="px-3 px-md-4 px-xl-5 py-4">
         <h2 className="fw-semibold mb-1" style={{ fontSize: '1.5rem', color: '#1E3A8A' }}>Koleksi Terbaru</h2>
-        <p className="mb-3" style={{ color: '#475569', fontSize: '.95rem' }}>Buku-buku yang baru saja ditambahkan.</p>
+        <p className="mb-3" style={{ color: '#475569', fontSize: '1rem' }}>Buku-buku yang baru saja ditambahkan.</p>
         <div className="bg-white border rounded-4 shadow-sm d-flex flex-column align-items-center justify-content-center text-center p-5">
           <i className="fa-solid fa-book-open mb-3" style={{ fontSize: '3rem', color: '#94a3b8' }}></i>
           <p className="mb-3 fw-medium" style={{ color: '#475569' }}>Koleksi buku masih belum tersedia</p>
@@ -111,13 +111,13 @@ export default function Home({ onPageChange }) {
               onMouseEnter={(e) => { e.currentTarget.style.transform = 'scale(1.015)'; e.currentTarget.style.boxShadow = '0 12px 24px rgba(0,0,0,.18)'; }}
               onMouseLeave={(e) => { e.currentTarget.style.transform = ''; e.currentTarget.style.boxShadow = ''; }}
             >
-              <button type="button" className="position-absolute top-0 end-0 m-3 p-2 rounded-circle bg-white bg-opacity-90 text-dark" style={{ width: 34, height: 34, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '.75rem', border: 'none', cursor: 'pointer', boxShadow: '0 2px 6px rgba(0,0,0,.15)' }} aria-hidden="true">
+              <button type="button" className="position-absolute top-0 end-0 m-3 p-2 rounded-circle bg-white bg-opacity-90 text-dark" style={{ width: 34, height: 34, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1rem', border: 'none', cursor: 'pointer', boxShadow: '0 2px 6px rgba(0,0,0,.15)' }} aria-hidden="true">
                 <i className="fa-solid fa-arrow-right"></i>
               </button>
               <div className="position-absolute bottom-0 start-0 end-0 p-4" style={{ background: 'linear-gradient(transparent 0%, rgba(0,0,0,.75) 100%)' }}>
-                <span className="badge mb-2" style={{ backgroundColor: '#1E3A8A', color: '#ffffff', fontSize: '.7rem', padding: '4px 10px', borderRadius: '999px' }}>{newsData[0].date}</span>
+                <span className="badge mb-2" style={{ backgroundColor: '#1E3A8A', color: '#ffffff', fontSize: '1rem', padding: '4px 10px', borderRadius: '999px' }}>{newsData[0].date}</span>
                 <h3 className="fw-semibold mb-2" style={{ color: '#ffffff', fontSize: '1.25rem', lineHeight: 1.35, margin: 0 }}>{newsData[0].title}</h3>
-                <p className="mb-0" style={{ color: 'rgba(255,255,255,.85)', fontSize: '.9rem', lineHeight: 1.5, maxWidth: '88%', margin: 0 }}>{newsData[0].desc}</p>
+                <p className="mb-0" style={{ color: 'rgba(255,255,255,.85)', fontSize: '1rem', lineHeight: 1.5, maxWidth: '88%', margin: 0 }}>{newsData[0].desc}</p>
               </div>
             </a>
           </div>
@@ -137,11 +137,11 @@ export default function Home({ onPageChange }) {
                 >
                   <img src={n.thumbnail} alt="" className="rounded-2 flex-shrink-0" style={{ width: 80, height: 60, objectFit: 'cover' }} />
                   <div className="flex-grow-1 d-flex flex-column">
-                    <div className="text-muted d-flex align-items-center gap-1 mb-1" style={{ fontSize: '.72rem' }}>
+                    <div className="text-muted d-flex align-items-center gap-1 mb-1" style={{ fontSize: '1rem' }}>
                       <i className="fa-regular fa-calendar" style={{ color: '#9ca3af' }}></i> {n.date}
                     </div>
-                    <div className="fw-semibold" style={{ fontSize: '.88rem', color: '#111827', lineHeight: 1.4, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden', maxHeight: '3.2rem', margin: 0 }}>{n.title}</div>
-                    <span className="mt-auto text-decoration-none" style={{ fontSize: '.8rem', color: '#1E3A8A', fontWeight: 500, marginTop: '.5rem' }}>                    Baca Selengkapnya <i className="fa-solid fa-arrow-right" style={{ fontSize: '.6rem', marginLeft: '.2rem' }}></i></span>
+                    <div className="fw-semibold" style={{ fontSize: '1rem', color: '#111827', lineHeight: 1.4, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden', maxHeight: '3.2rem', margin: 0 }}>{n.title}</div>
+                    <span className="mt-auto text-decoration-none" style={{ fontSize: '1rem', color: '#1E3A8A', fontWeight: 500, marginTop: '.5rem' }}>                    Baca Selengkapnya <i className="fa-solid fa-arrow-right" style={{ fontSize: '1rem', marginLeft: '.2rem' }}></i></span>
                   </div>
                 </a>
               ))}

@@ -26,7 +26,7 @@ function StatusBadge({ status }) {
   return (
     <span
       className={`badge ${config.className} px-3 py-2 d-inline-flex align-items-center gap-2`}
-      style={{ fontSize: '0.875rem' }}
+      style={{ fontSize: '1rem' }}
     >
       <i className={`fa-solid ${config.icon}`}></i>
       {config.text}
@@ -94,7 +94,7 @@ export default function VisitProofModal({ show, visit, onClose, onVerified }) {
       }
     >
       {downloadError && (
-        <div className="alert alert-danger py-2 px-3 small" role="alert">
+        <div className="alert alert-danger py-2 px-3" role="alert">
           <i className="fa-solid fa-circle-exclamation me-2"></i>
           {downloadError}
         </div>
@@ -124,13 +124,13 @@ export default function VisitProofModal({ show, visit, onClose, onVerified }) {
           >
             <div className="d-flex justify-content-between align-items-start gap-3 mb-2 flex-wrap">
               <div>
-                <div className="small text-white-50 fw-semibold" style={{ letterSpacing: '0.02em' }}>
+                <div className="text-white-50 fw-semibold" style={{ letterSpacing: '0.02em' }}>
                   Kode Booking
                 </div>
                 <div className="display-4 fw-semibold font-monospace" style={{ letterSpacing: '0.02em', wordBreak: 'break-all' }}>
                   {visit.bookingCode}
                 </div>
-                <div className="small text-white-70 mt-1">
+                <div className="text-white-70 mt-1">
                   <i className="fa-regular fa-calendar me-1"></i>
                   {formatDateID(visit.visitDate)}
                 </div>
@@ -159,13 +159,13 @@ export default function VisitProofModal({ show, visit, onClose, onVerified }) {
             >
               <div className="d-flex justify-content-between align-items-start gap-2 mb-2">
                 <div>
-                  <div className="small text-white-50 fw-semibold" style={{ letterSpacing: '0.02em' }}>
+                  <div className="text-white-50 fw-semibold" style={{ letterSpacing: '0.02em' }}>
                     Kode Booking
                   </div>
                   <div className="display-5 fw-semibold font-monospace" style={{ letterSpacing: '0.02em' }}>
                     {visit.bookingCode}
                   </div>
-                  <div className="small text-white-70 mt-1">
+                  <div className="text-white-70 mt-1">
                     <i className="fa-regular fa-calendar me-1"></i>
                     {formatDateID(visit.visitDate)}
                   </div>
@@ -177,7 +177,7 @@ export default function VisitProofModal({ show, visit, onClose, onVerified }) {
                 <BarcodeImage value={visit.barcode} height={44} fontSize={11} />
               </div>
               <div className="d-flex justify-content-between align-items-center gap-2">
-                <div className="small text-white-50 font-monospace text-break">{visit.barcode}</div>
+                <div className="text-white-50 font-monospace text-break">{visit.barcode}</div>
                 <button
                   type="button"
                   className="btn btn-sm btn-light fw-semibold flex-shrink-0"
@@ -202,26 +202,26 @@ export default function VisitProofModal({ show, visit, onClose, onVerified }) {
           <div className="row g-3 mt-1">
             <div className="col-sm-6">
               <div className="border rounded-3 p-3 h-100 bg-light">
-                <div className="text-muted small">Nama Pengunjung</div>
+                <div className="text-muted">Nama Pengunjung</div>
                 <div className="fw-semibold text-dark">{visit.name || '-'}</div>
               </div>
             </div>
             <div className="col-sm-6">
               <div className="border rounded-3 p-3 h-100 bg-light">
-                <div className="text-muted small">Nomor Identitas / Anggota</div>
+                <div className="text-muted">Nomor Identitas / Anggota</div>
                 <div className="fw-semibold text-dark">{visit.identityNo || visit.memberNo || '-'}</div>
               </div>
             </div>
             <div className="col-sm-6">
               <div className="border rounded-3 p-3 h-100 bg-light">
-                <div className="text-muted small">Tanggal / Waktu Pengajuan</div>
+                <div className="text-muted">Tanggal / Waktu Pengajuan</div>
                 <div className="fw-semibold text-dark">{formatDateID(visit.visitDate)}</div>
-                <div className="small text-muted">{formatDateTimeID(visit.createdAt)}</div>
+                <div className="text-muted">{formatDateTimeID(visit.createdAt)}</div>
               </div>
             </div>
             <div className="col-sm-6">
               <div className="border rounded-3 p-3 h-100 bg-light">
-                <div className="text-muted small">Tujuan Kunjungan</div>
+                <div className="text-muted">Tujuan Kunjungan</div>
                 <div className="fw-semibold text-dark">{visit.purpose || '-'}</div>
               </div>
             </div>
@@ -242,9 +242,9 @@ export default function VisitProofModal({ show, visit, onClose, onVerified }) {
                   </div>
                 </div>
                 <div className="fw-semibold">{dutyOfficer.name}</div>
-                <div className="small text-muted">{dutyOfficer.jabatan}</div>
-                <div className="small text-muted">NIP: {dutyOfficer.nip}</div>
-                <div className="small text-muted">{dutyOfficer.shift}</div>
+                <div className="text-muted">{dutyOfficer.jabatan}</div>
+                <div className="text-muted">NIP: {dutyOfficer.nip}</div>
+                <div className="text-muted">{dutyOfficer.shift}</div>
               </div>
             </div>
             <div className="col-md-6">
@@ -268,15 +268,15 @@ export default function VisitProofModal({ show, visit, onClose, onVerified }) {
                 {verifier ? (
                   <>
                     <div className="fw-semibold">{verifier.name}</div>
-                    <div className="small text-muted">{verifier.jabatan}</div>
-                    <div className="small text-muted">NIP: {verifier.nip}</div>
-                    <div className="small text-muted">{formatDateTimeID(verifier.verifiedAt)}</div>
-                    {visit.verificationNote && <div className="small text-muted mt-1">Catatan: {visit.verificationNote}</div>}
+                    <div className="text-muted">{verifier.jabatan}</div>
+                    <div className="text-muted">NIP: {verifier.nip}</div>
+                    <div className="text-muted">{formatDateTimeID(verifier.verifiedAt)}</div>
+                    {visit.verificationNote && <div className="text-muted mt-1">Catatan: {visit.verificationNote}</div>}
                   </>
                 ) : (
                   <>
                     <div className="fw-semibold text-muted">Menunggu verifikasi petugas</div>
-                    <div className="small text-muted">Data ini belum masuk sebagai kunjungan sampai diverifikasi.</div>
+                    <div className="text-muted">Data ini belum masuk sebagai kunjungan sampai diverifikasi.</div>
                   </>
                 )}
               </div>

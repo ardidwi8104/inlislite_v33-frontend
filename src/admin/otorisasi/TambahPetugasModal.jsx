@@ -80,7 +80,7 @@ export default function TambahPetugasModal({ show, onClose, onSave }) {
       <form id="tambah-petugas-form" onSubmit={submit} noValidate>
         <div className="row g-3">
           <div className="col-12 field-relative">
-            <label htmlFor="tp-username" className="form-label small fw-semibold">Username<span className="text-danger">*</span></label>
+            <label htmlFor="tp-username" className="form-label fw-semibold">Username<span className="text-danger">*</span></label>
             <input
               id="tp-username"
               type="text"
@@ -94,16 +94,16 @@ export default function TambahPetugasModal({ show, onClose, onSave }) {
           </div>
 
           <div className="col-md-6">
-            <label htmlFor="tp-nama-depan" className="form-label small fw-semibold">Nama Depan</label>
+            <label htmlFor="tp-nama-depan" className="form-label fw-semibold">Nama Depan</label>
             <input id="tp-nama-depan" type="text" className="form-control" placeholder="Nama Depan" value={form.namaDepan} onChange={(e) => set('namaDepan', e.target.value)} />
           </div>
           <div className="col-md-6">
-            <label htmlFor="tp-nama-belakang" className="form-label small fw-semibold">Nama Belakang</label>
+            <label htmlFor="tp-nama-belakang" className="form-label fw-semibold">Nama Belakang</label>
             <input id="tp-nama-belakang" type="text" className="form-control" placeholder="Nama Belakang" value={form.namaBelakang} onChange={(e) => set('namaBelakang', e.target.value)} />
           </div>
 
           <div className="col-md-6 field-relative">
-            <label htmlFor="tp-email" className="form-label small fw-semibold">Email<span className="text-danger">*</span></label>
+            <label htmlFor="tp-email" className="form-label fw-semibold">Email<span className="text-danger">*</span></label>
             <input
               id="tp-email"
               type="email"
@@ -115,12 +115,12 @@ export default function TambahPetugasModal({ show, onClose, onSave }) {
             {errors.email && <div className="invalid-feedback">{errors.email}</div>}
           </div>
           <div className="col-md-6">
-            <label htmlFor="tp-telepon" className="form-label small fw-semibold">No. Telepon</label>
+            <label htmlFor="tp-telepon" className="form-label fw-semibold">No. Telepon</label>
             <input id="tp-telepon" type="tel" className="form-control" placeholder="No. Telepon" value={form.telepon} onChange={(e) => set('telepon', e.target.value)} />
           </div>
 
           <div className="col-md-6 field-relative">
-            <label htmlFor="tp-password" className="form-label small fw-semibold">Password</label>
+            <label htmlFor="tp-password" className="form-label fw-semibold">Password</label>
             <input
               id="tp-password"
               type="password"
@@ -137,7 +137,7 @@ export default function TambahPetugasModal({ show, onClose, onSave }) {
             )}
           </div>
           <div className="col-md-6 field-relative">
-            <label htmlFor="tp-konfirmasi" className="form-label small fw-semibold">Konfirmasi Password</label>
+            <label htmlFor="tp-konfirmasi" className="form-label fw-semibold">Konfirmasi Password</label>
             <input
               id="tp-konfirmasi"
               type="password"
@@ -151,7 +151,7 @@ export default function TambahPetugasModal({ show, onClose, onSave }) {
           </div>
 
           <div className="col-12">
-            <label htmlFor="tp-lokasi" className="form-label small fw-semibold">Akses Lokasi Perpustakaan <span className="text-danger">*</span></label>
+            <label htmlFor="tp-lokasi" className="form-label fw-semibold">Akses Lokasi Perpustakaan <span className="text-danger">*</span></label>
             <select
               id="tp-lokasi"
               className="form-select"
@@ -168,7 +168,7 @@ export default function TambahPetugasModal({ show, onClose, onSave }) {
                 {form.aksesLokasi.map((lok) => (
                   <span key={lok} className="badge rounded-pill text-bg-light border d-inline-flex align-items-center gap-1 px-2 py-1">
                     {lok}
-                    <button type="button" className="btn-close btn-close-sm" aria-label={`Hapus ${lok}`} style={{ fontSize: '0.55rem' }} onClick={() => toggleLokasi(lok)}></button>
+                    <button type="button" className="btn-close btn-close-sm" aria-label={`Hapus ${lok}`} style={{ fontSize: '1rem' }} onClick={() => toggleLokasi(lok)}></button>
                   </span>
                 ))}
               </div>

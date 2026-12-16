@@ -56,7 +56,7 @@ export default function Modal({
                 </span>
                 <div>
                   <h5 className="modal-title fw-semibold mb-0">{title}</h5>
-                  {subtitle && <div className="small opacity-75 mt-1">{subtitle}</div>}
+                  {subtitle && <div className="opacity-75 mt-1">{subtitle}</div>}
                 </div>
               </div>
               <button

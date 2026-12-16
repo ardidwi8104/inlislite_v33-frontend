@@ -19,13 +19,13 @@ export default function StatistikAnggota({ onPageChange }) {
       <div className="container-fluid px-3 px-md-5" style={{ maxWidth: '1240px' }}>
         
         <div className="mb-4" style={{ maxWidth: '70ch' }}>
-          <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '0.78rem', letterSpacing: '0.02em' }}>
+          <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '1rem', letterSpacing: '0.02em' }}>
             Statistik
           </p>
           <h1 className="mb-2" style={{ color: '#1b3878', fontSize: 'clamp(1.9rem, 3.2vw, 2.6rem)', lineHeight: 1.06 }}>
             Statistik Anggota
           </h1>
-          <p className="text-muted small mb-0">
+          <p className="text-muted mb-0">
             Data keanggotaan perpustakaan
           </p>
         </div>
@@ -42,7 +42,7 @@ export default function StatistikAnggota({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">710</h4>
-                <div className="text-muted small">Total Anggota</div>
+                <div className="text-muted">Total Anggota</div>
               </div>
             </div>
           </div>
@@ -57,7 +57,7 @@ export default function StatistikAnggota({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">698</h4>
-                <div className="text-muted small">Anggota Aktif</div>
+                <div className="text-muted">Anggota Aktif</div>
               </div>
             </div>
           </div>
@@ -72,7 +72,7 @@ export default function StatistikAnggota({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">24</h4>
-                <div className="text-muted small">Bulan Ini</div>
+                <div className="text-muted">Bulan Ini</div>
               </div>
             </div>
           </div>
@@ -87,7 +87,7 @@ export default function StatistikAnggota({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">12</h4>
-                <div className="text-muted small">Tidak Aktif</div>
+                <div className="text-muted">Tidak Aktif</div>
               </div>
             </div>
           </div>
@@ -105,7 +105,7 @@ export default function StatistikAnggota({ onPageChange }) {
               <div className="d-flex flex-column gap-4 py-2">
                 {genderData.map((g, idx) => (
                   <div key={idx}>
-                    <div className="d-flex justify-content-between align-items-center small mb-2">
+                    <div className="d-flex justify-content-between align-items-center mb-2">
                       <span className="fw-semibold text-dark fs-6">{g.label}</span>
                       <span className="text-muted fw-semibold font-monospace">
                         {g.count} ({g.percent}%)
@@ -125,7 +125,7 @@ export default function StatistikAnggota({ onPageChange }) {
                 ))}
               </div>
 
-              <div className="mt-4 p-3 bg-light rounded border text-muted small">
+              <div className="mt-4 p-3 bg-light rounded border text-muted">
                 <i className="fa-solid fa-circle-info text-primary me-2"></i>
                 Rasio proporsi anggota pria dan wanita berimbang untuk mendukung program literasi inklusif di perpustakaan.
               </div>

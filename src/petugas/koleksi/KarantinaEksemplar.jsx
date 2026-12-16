@@ -185,13 +185,13 @@ export default function KarantinaEksemplar() {
                       {row.no_barcode}
                     </span>
                   </td>
-                  <td className="small text-muted">{row.tgl_pengadaan}</td>
+                  <td className="text-muted">{row.tgl_pengadaan}</td>
                   <td>
                     <span className="badge bg-light text-dark border font-monospace">{row.no_induk}</span>
                   </td>
                   <td>
                     <div className="fw-semibold text-dark">{row.data_bib}</div>
-                    <span className="badge bg-danger-subtle text-danger border mt-1" style={{ fontSize: '0.7rem' }}>
+                    <span className="badge bg-danger-subtle text-danger border mt-1" style={{ fontSize: '1rem' }}>
                       <i className="fa-solid fa-triangle-exclamation me-1"></i>Eksemplar Rusak / Karantina
                     </span>
                   </td>

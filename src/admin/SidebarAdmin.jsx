@@ -70,7 +70,7 @@ export default function SidebarAdmin({ activeMenu, setActiveMenu, sidebarOpen, s
                         const childActive = childKey && activeMenu === childKey;
                         return (
                           <button key={child} type="button" onClick={() => childKey ? select(childKey) : null} className={`bo-nav-child${childActive ? ' is-active' : ''}`} title={!childKey ? 'Belum tersedia' : undefined}>
-                            <i className={CHILD_ICONS[child] || 'fa-solid fa-circle'} aria-hidden="true" style={{ width: '16px', textAlign: 'center', fontSize: '0.85rem' }}></i>
+                            <i className={CHILD_ICONS[child] || 'fa-solid fa-circle'} aria-hidden="true" style={{ width: '16px', textAlign: 'center', fontSize: '1rem' }}></i>
                             <span>{child}</span>
                             {!childKey ? <span className="bo-nav-soon">Segera</span> : null}
                           </button>

@@ -81,7 +81,7 @@ export default function SalinKatalog() {
           <div className="card-body p-4">
             <form onSubmit={handlePreview}>
               <div className="mb-3">
-                <label className="form-label fw-semibold small text-muted">Format Berkas MARC</label>
+                <label className="form-label fw-semibold text-muted">Format Berkas MARC</label>
                 <div className="d-flex align-items-center gap-4">
                   <div className="form-check">
                     <input
@@ -115,7 +115,7 @@ export default function SalinKatalog() {
               </div>
 
               <div className="mb-3">
-                <label className="form-label fw-semibold small text-muted" htmlFor="fileMarcInput">
+                <label className="form-label fw-semibold text-muted" htmlFor="fileMarcInput">
                   Pilih Berkas MARC
                 </label>
                 <input
@@ -190,8 +190,8 @@ export default function SalinKatalog() {
                         <td className="font-monospace">{item.tag020}</td>
                         <td className="fw-semibold">{item.tag100}</td>
                         <td className="fw-semibold text-dark">{item.tag245}</td>
-                        <td className="small text-muted">{item.tag260}</td>
-                        <td className="small">{item.tag300}</td>
+                        <td className="text-muted">{item.tag260}</td>
+                        <td className="">{item.tag300}</td>
                       </tr>
                     ))}
                   </tbody>

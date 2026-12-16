@@ -29,7 +29,7 @@ export default function Footer() {
                 Perpustakaan<br />Mitra
               </h3>
             </div>
-            <p style={{ color: '#94A3B8', fontSize: '0.9rem', lineHeight: 1.65, maxWidth: '390px' }}>
+            <p style={{ color: '#94A3B8', fontSize: '1rem', lineHeight: 1.65, maxWidth: '390px' }}>
               Dinas Perpustakaan Mitra berkomitmen untuk menyediakan layanan perpustakaan berkualitas bagi seluruh lapisan masyarakat di wilayah Daerah kami.
             </p>
             <div className="d-flex gap-2 mt-3">
@@ -46,7 +46,7 @@ export default function Footer() {
                   style={{ width: 38, height: 38, backgroundColor: 'rgba(255,255,255,0.1)', color: '#fff', transition: 'color .2s ease, background-color .2s ease, border-color .2s ease' }}
                   aria-label={s.icon}
                 >
-                  <i className={s.icon} style={{ fontSize: '.95rem' }}></i>
+                  <i className={s.icon} style={{ fontSize: '1rem' }}></i>
                 </a>
               ))}
             </div>
@@ -55,7 +55,7 @@ export default function Footer() {
           {/* Kolom 2: Layanan */}
           <div className="col-lg-4 col-md-6">
             <h4 className="fw-semibold text-white mb-3" style={{ fontSize: '1.15rem' }}>Layanan</h4>
-            <ul className="list-unstyled d-flex flex-column gap-2 mb-0" style={{ fontSize: '0.9rem' }}>
+            <ul className="list-unstyled d-flex flex-column gap-2 mb-0" style={{ fontSize: '1rem' }}>
               {[
                 'Daftar Anggota Online',
                 'Katalog OPAC',
@@ -78,7 +78,7 @@ export default function Footer() {
           {/* Kolom 3: Kontak & Lokasi */}
           <div className="col-lg-4 col-md-6">
             <h4 className="fw-semibold text-white mb-3" style={{ fontSize: '1.15rem' }}>Kontak &amp; Lokasi</h4>
-            <ul className="list-unstyled d-flex flex-column gap-3 mb-0" style={{ fontSize: '0.9rem' }}>
+            <ul className="list-unstyled d-flex flex-column gap-3 mb-0" style={{ fontSize: '1rem' }}>
               <li className="d-flex gap-3">
                 <i className="fa-solid fa-location-dot flex-shrink-0" style={{ color: '#38BDF8', fontSize: '1.05rem', width: 20, textAlign: 'center', marginTop: 2 }}></i>
                 <span style={{ color: '#94A3B8' }}>Jl. Korpri KM. 9, Kelurahan Nipah-Nipah, Kecamatan Penajam, Kabupaten Penajam Paser Utara, Kalimantan Timur</span>
@@ -94,10 +94,10 @@ export default function Footer() {
               <li className="d-flex gap-3">
                 <i className="fa-regular fa-clock flex-shrink-0" style={{ color: '#38BDF8', fontSize: '1.05rem', width: 20, textAlign: 'center', marginTop: 2 }}></i>
                 <div style={{ color: '#94A3B8' }}>
-                  <div className="fw-semibold text-white" style={{ fontSize: '0.9rem' }}>Jam Operasional:</div>
-                  <div>• Senin – Jumat: Pukul 08.00 – 19.00 WITA</div>
-                  <div>• Sabtu – Minggu: Pukul 09.00 – 15.30 WITA</div>
-                  <div className="fst-italic mt-1" style={{ fontSize: '0.8rem' }}>*Perpustakaan tutup pada hari Libur Nasional dan Cuti Bersama.</div>
+                  <div className="fw-semibold text-white" style={{ fontSize: '1rem' }}>Jam Operasional:</div>
+                  <div>ï¿½ Senin ï¿½ Jumat: Pukul 08.00 ï¿½ 19.00 WITA</div>
+                  <div>ï¿½ Sabtu ï¿½ Minggu: Pukul 09.00 ï¿½ 15.30 WITA</div>
+                  <div className="fst-italic mt-1" style={{ fontSize: '1rem' }}>*Perpustakaan tutup pada hari Libur Nasional dan Cuti Bersama.</div>
                 </div>
               </li>
             </ul>
@@ -106,8 +106,8 @@ export default function Footer() {
 
         <hr style={{ borderColor: 'rgba(255,255,255,0.1)', margin: '24px 0 24px', opacity: 1 }} />
 
-        <div className="text-center" style={{ color: '#94A3B8', fontSize: '0.875rem' }}>
-          © 2026 Perpustakaan Mitra. All rights reserved.
+        <div className="text-center" style={{ color: '#94A3B8', fontSize: '1rem' }}>
+          ï¿½ 2026 Perpustakaan Mitra. All rights reserved.
         </div>
       </div>
     </footer>

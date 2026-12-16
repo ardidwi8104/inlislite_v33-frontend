@@ -38,7 +38,7 @@ export default function Statistik({ onPageChange }) {
         style={{ width: '100%', maxWidth: 'none', marginLeft: 0, marginRight: 0, paddingLeft: '1rem', paddingRight: '1rem' }}
       >
         {/* Title */}
-        <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '0.78rem', letterSpacing: '0.02em' }}>
+        <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '1rem', letterSpacing: '0.02em' }}>
           Statistik
         </p>
         <h1
@@ -83,15 +83,15 @@ export default function Statistik({ onPageChange }) {
                 {it.title}
               </h3>
               <p
-                className="text-sm text-slate-500 mb-6"
-                style={{ fontSize: '0.875rem', color: '#6c757d', marginBottom: '1.5rem' }}
+                className="text-base text-slate-500 mb-6"
+                style={{ fontSize: '1rem', color: '#6c757d', marginBottom: '1.5rem' }}
               >
                 {it.desc}
               </p>
               <button
                 type="button"
                 onClick={() => { if (onPageChange) onPageChange(it.key); }}
-                className="inline-flex items-center gap-2 rounded-full bg-slate-800 text-white px-5 py-2 text-sm font-medium hover:bg-slate-700 transition-colors"
+                className="inline-flex items-center gap-2 rounded-full bg-slate-800 text-white px-5 py-2 text-base font-medium hover:bg-slate-700 transition-colors"
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -103,7 +103,7 @@ export default function Statistik({ onPageChange }) {
                   paddingRight: '1.25rem',
                   paddingTop: '0.5rem',
                   paddingBottom: '0.5rem',
-                  fontSize: '0.875rem',
+                  fontSize: '1rem',
                   fontWeight: 500,
                   border: 'none',
                   cursor: 'pointer',

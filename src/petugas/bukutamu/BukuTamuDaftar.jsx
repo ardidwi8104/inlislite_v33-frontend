@@ -223,15 +223,15 @@ export default function BukuTamuDaftar() {
                   {kategori === 'anggota' && paged.map((row, idx) => (
                     <tr key={row.id}>
                       <td className="text-center fw-semibold">{startIdx + idx + 1}</td>
-                      <td className="small">{row.tgl}</td>
+                      <td className="">{row.tgl}</td>
                       <td className="fw-semibold text-dark">{row.nama}</td>
                       <td>
                         <span className="badge bg-light text-primary border font-monospace d-inline-flex align-items-center gap-1">
                           <i className="fa-solid fa-id-card"></i> {row.noAnggota}
                         </span>
                       </td>
-                      <td className="small text-muted">{row.perpus}</td>
-                      <td className="small text-muted">{row.ruang}</td>
+                      <td className="text-muted">{row.perpus}</td>
+                      <td className="text-muted">{row.ruang}</td>
                       <td className="text-center">
                         <button
                           type="button"
@@ -248,12 +248,12 @@ export default function BukuTamuDaftar() {
                   {kategori === 'bukan-anggota' && paged.map((row, idx) => (
                     <tr key={row.id}>
                       <td className="text-center fw-semibold">{startIdx + idx + 1}</td>
-                      <td className="small">{row.tgl}</td>
+                      <td className="">{row.tgl}</td>
                       <td className="fw-semibold text-dark">{row.nama}</td>
                       <td><span className="badge bg-info-subtle text-info-emphasis border">{row.pekerjaan}</span></td>
                       <td><span className="badge bg-secondary-subtle text-secondary border">{row.pendidikan}</span></td>
-                      <td className="small text-muted">{row.perpus}</td>
-                      <td className="small text-muted">{row.ruang}</td>
+                      <td className="text-muted">{row.perpus}</td>
+                      <td className="text-muted">{row.ruang}</td>
                       <td className="text-center">
                         <button
                           type="button"
@@ -270,7 +270,7 @@ export default function BukuTamuDaftar() {
                   {kategori === 'rombongan' && paged.map((row, idx) => (
                     <tr key={row.id}>
                       <td className="text-center fw-semibold">{startIdx + idx + 1}</td>
-                      <td className="small">{row.tgl}</td>
+                      <td className="">{row.tgl}</td>
                       <td className="fw-semibold text-dark">{row.ketua}</td>
                       <td className="fw-semibold text-primary">{row.instansi}</td>
                       <td className="text-center fw-semibold font-monospace">
@@ -278,8 +278,8 @@ export default function BukuTamuDaftar() {
                           {row.jumlah} Orang
                         </span>
                       </td>
-                      <td className="small text-muted">{row.perpus}</td>
-                      <td className="small text-muted">{row.ruang}</td>
+                      <td className="text-muted">{row.perpus}</td>
+                      <td className="text-muted">{row.ruang}</td>
                       <td className="text-center">
                         <button
                           type="button"

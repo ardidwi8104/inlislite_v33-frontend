@@ -21,7 +21,7 @@ export function ConfirmModal({ title, message, onConfirm, onCancel, confirmLabel
         </>
       }
     >
-      <p className="text-muted small mb-0">{message}</p>
+      <p className="text-muted mb-0">{message}</p>
     </Modal>
   );
 }
@@ -37,7 +37,7 @@ export function SuccessModal({ message, onClose }) {
       size="sm"
       footer={<button type="button" className="btn text-white fw-semibold" style={{ backgroundColor: '#1b3878' }} onClick={onClose}>OK</button>}
     >
-      <p className="text-muted small mb-0">{message}</p>
+      <p className="text-muted mb-0">{message}</p>
     </Modal>
   );
 }
@@ -80,7 +80,7 @@ export function Controls({ entries, setEntries, search, setSearch }) {
 export function DataTableFooter({ startIdx, entries, total, page, setPage, totalPages }) {
   return (
     <div className="berita-footer">
-      <span className="small text-muted">Showing {total === 0 ? 0 : startIdx + 1} to {Math.min(startIdx + entries, total)} of {total} entries</span>
+      <span className="text-muted">Showing {total === 0 ? 0 : startIdx + 1} to {Math.min(startIdx + entries, total)} of {total} entries</span>
       <nav className="berita-pagination" aria-label="Navigasi halaman">
         <button type="button" disabled={page <= 1} onClick={() => setPage(1)} title="Halaman pertama" aria-label="Halaman pertama"><i className="fa-solid fa-angles-left" aria-hidden="true"></i></button>
         <button type="button" disabled={page <= 1} onClick={() => setPage(page - 1)} title="Sebelumnya" aria-label="Sebelumnya"><i className="fa-solid fa-angle-left" aria-hidden="true"></i></button>

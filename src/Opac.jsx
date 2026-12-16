@@ -76,7 +76,7 @@ export default function Opac({ onPageChange = null, initialQuery = '' }) {
     border: `1px solid ${BORDER}`,
     borderRadius: '8px',
     padding: '10px 12px',
-    fontSize: '0.95rem',
+    fontSize: '1rem',
     color: TEXT_DARK,
     outline: 'none',
     backgroundColor: '#FFFFFF',
@@ -85,7 +85,7 @@ export default function Opac({ onPageChange = null, initialQuery = '' }) {
   const filterInput = {
     ...inputBase,
     backgroundColor: FILTER_BG,
-    fontSize: '0.9rem',
+    fontSize: '1rem',
   };
 
   return (
@@ -118,7 +118,7 @@ export default function Opac({ onPageChange = null, initialQuery = '' }) {
             <i className="fa-solid fa-book-open" aria-hidden="true" style={{ color: '#FFFFFF' }}></i>
             <span>Katalog Perpustakaan</span>
           </h1>
-          <p style={{ color: '#E2E8F0', fontSize: '0.95rem', margin: '0 auto 28px', maxWidth: '720px' }}>
+          <p style={{ color: '#E2E8F0', fontSize: '1rem', margin: '0 auto 28px', maxWidth: '720px' }}>
             Temukan referensi, buku, dan koleksi literatur dengan mudah dan cepat.
           </p>
 
@@ -179,7 +179,7 @@ export default function Opac({ onPageChange = null, initialQuery = '' }) {
                   borderRadius: '8px',
                   padding: '10px 16px',
                   fontWeight: 600,
-                  fontSize: '0.95rem',
+                  fontSize: '1rem',
                   display: 'inline-flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -273,7 +273,7 @@ export default function Opac({ onPageChange = null, initialQuery = '' }) {
                   display: 'flex',
                   alignItems: 'center',
                   gap: '10px',
-                  fontSize: '0.98rem',
+                  fontSize: '1rem',
                 }}
               >
                 <i className="fa-solid fa-chart-pie" aria-hidden="true"></i>
@@ -290,7 +290,7 @@ export default function Opac({ onPageChange = null, initialQuery = '' }) {
                   <div style={{ fontSize: '1.5rem', fontWeight: 600, color: TEXT_DARK, lineHeight: 1.1 }}>
                     {katalogBuku.length}
                   </div>
-                  <div style={{ fontSize: '0.8rem', color: TEXT_MUTED, marginTop: '4px' }}>Total Katalog</div>
+                  <div style={{ fontSize: '1rem', color: TEXT_MUTED, marginTop: '4px' }}>Total Katalog</div>
                 </div>
               </div>
             </div>
@@ -401,15 +401,15 @@ export default function Opac({ onPageChange = null, initialQuery = '' }) {
                           <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 600, color: TEXT_DARK, lineHeight: 1.3, overflowWrap: 'anywhere' }}>
                             {b.judul}
                           </h3>
-                          <div style={{ fontSize: '0.85rem', color: TEXT_MUTED, marginTop: '2px', overflowWrap: 'anywhere' }}>{b.pengarang}</div>
+                          <div style={{ fontSize: '1rem', color: TEXT_MUTED, marginTop: '2px', overflowWrap: 'anywhere' }}>{b.pengarang}</div>
                         </div>
                       </div>
-                      <div style={{ fontSize: '0.82rem', color: TEXT_MUTED, lineHeight: 1.45, overflowWrap: 'anywhere' }}>
+                      <div style={{ fontSize: '1rem', color: TEXT_MUTED, lineHeight: 1.45, overflowWrap: 'anywhere' }}>
                         <div><strong style={{ color: TEXT_DARK, fontWeight: 600 }}>Penerbit:</strong> {b.penerbit}</div>
                         <div><strong style={{ color: TEXT_DARK, fontWeight: 600 }}>Tahun:</strong> {b.tahun}</div>
                         <div><strong style={{ color: TEXT_DARK, fontWeight: 600 }}>Subjek:</strong> {b.subjek}</div>
                       </div>
-                      <p style={{ margin: 0, fontSize: '0.84rem', color: '#475569', lineHeight: 1.5, overflowWrap: 'anywhere' }}>{b.sinopsis}</p>
+                      <p style={{ margin: 0, fontSize: '1rem', color: '#475569', lineHeight: 1.5, overflowWrap: 'anywhere' }}>{b.sinopsis}</p>
                       <div
                         style={{
                           marginTop: 'auto',
@@ -424,7 +424,7 @@ export default function Opac({ onPageChange = null, initialQuery = '' }) {
                       >
                         <span
                           style={{
-                            fontSize: '0.78rem',
+                            fontSize: '1rem',
                             fontWeight: 600,
                             color: String(b.ketersediaan).startsWith('Tersedia') ? '#15803d' : '#b45309',
                             backgroundColor: String(b.ketersediaan).startsWith('Tersedia') ? '#ecfdf3' : '#fff7ed',
@@ -434,7 +434,7 @@ export default function Opac({ onPageChange = null, initialQuery = '' }) {
                         >
                           {b.ketersediaan}
                         </span>
-                        <span style={{ fontSize: '0.75rem', color: TEXT_PLACEHOLDER }}>{b.bibid}</span>
+                        <span style={{ fontSize: '1rem', color: TEXT_PLACEHOLDER }}>{b.bibid}</span>
                       </div>
                     </article>
                   ))}
@@ -446,13 +446,13 @@ export default function Opac({ onPageChange = null, initialQuery = '' }) {
 
         {/* C. Meta Info */}
         <div style={{ textAlign: 'center', marginTop: '32px', marginBottom: '48px' }}>
-          <div style={{ color: TEXT_MUTED, fontSize: '0.85rem' }}>
+          <div style={{ color: TEXT_MUTED, fontSize: '1rem' }}>
             <i className="fa-solid fa-list-ul" aria-hidden="true" style={{ color: '#3B82F6', marginRight: '8px' }}></i>
             <span>
               Total <strong style={{ fontWeight: 600 }}>{hasil.length}</strong> koleksi ditemukan
             </span>
           </div>
-          <div style={{ color: TEXT_MUTED, fontSize: '0.85rem', marginTop: '6px' }}>
+          <div style={{ color: TEXT_MUTED, fontSize: '1rem', marginTop: '6px' }}>
             <i className="fa-solid fa-bolt" aria-hidden="true" style={{ color: '#F59E0B', marginRight: '8px' }}></i>
             <span>
               Waktu muat: <strong style={{ fontWeight: 600 }}>{muatWaktu}</strong> detik

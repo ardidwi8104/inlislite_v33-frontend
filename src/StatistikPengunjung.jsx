@@ -29,18 +29,18 @@ export default function StatistikPengunjung({ onPageChange }) {
         
         <div className="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3 mb-4">
           <div style={{ maxWidth: '70ch' }}>
-            <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '0.78rem', letterSpacing: '0.02em' }}>
+            <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '1rem', letterSpacing: '0.02em' }}>
               Statistik
             </p>
             <h1 className="mb-2" style={{ color: '#1b3878', fontSize: 'clamp(1.9rem, 3.2vw, 2.6rem)', lineHeight: 1.06 }}>
               Statistik Pengunjung
             </h1>
-            <p className="text-muted small mb-0">
+            <p className="text-muted mb-0">
               Rekapitulasi dan pemantauan jumlah pengunjung perpustakaan dengan grafik progress
             </p>
           </div>
           <div className="d-flex align-items-center gap-2 ms-md-auto flex-shrink-0">
-            <label className="small fw-semibold text-muted" htmlFor="statistik-pengunjung-tahun">Tahun:</label>
+            <label className="fw-semibold text-muted" htmlFor="statistik-pengunjung-tahun">Tahun:</label>
             <select
               id="statistik-pengunjung-tahun"
               className="form-select form-select-sm fw-semibold border-primary shadow-sm"
@@ -67,7 +67,7 @@ export default function StatistikPengunjung({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">1.644</h4>
-                <div className="text-muted small">Total Tahun {selectedTahun}</div>
+                <div className="text-muted">Total Tahun {selectedTahun}</div>
               </div>
             </div>
           </div>
@@ -82,7 +82,7 @@ export default function StatistikPengunjung({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">42</h4>
-                <div className="text-muted small">Pengunjung Hari Ini</div>
+                <div className="text-muted">Pengunjung Hari Ini</div>
               </div>
             </div>
           </div>
@@ -97,7 +97,7 @@ export default function StatistikPengunjung({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">355</h4>
-                <div className="text-muted small">Pengunjung Bulan Ini</div>
+                <div className="text-muted">Pengunjung Bulan Ini</div>
               </div>
             </div>
           </div>
@@ -112,7 +112,7 @@ export default function StatistikPengunjung({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">294</h4>
-                <div className="text-muted small">Rata-rata Per Bulan</div>
+                <div className="text-muted">Rata-rata Per Bulan</div>
               </div>
             </div>
           </div>
@@ -135,11 +135,11 @@ export default function StatistikPengunjung({ onPageChange }) {
               <div className="d-flex flex-column gap-3">
                 {bulans.map((b) => (
                   <div key={b.no}>
-                    <div className="d-flex justify-content-between align-items-center small mb-1">
+                    <div className="d-flex justify-content-between align-items-center mb-1">
                       <div className="d-flex align-items-center gap-2">
                         <span className="fw-semibold text-dark" style={{ minWidth: '80px' }}>{b.nama}</span>
                         {b.ramai && (
-                          <span className="badge bg-success" style={{ fontSize: '0.75rem' }}>
+                          <span className="badge bg-success" style={{ fontSize: '1rem' }}>
                             <i className="fa-solid fa-fire me-1"></i> Ramai
                           </span>
                         )}
@@ -171,14 +171,14 @@ export default function StatistikPengunjung({ onPageChange }) {
                 <h5 className="fw-semibold pb-2 mb-2 border-bottom" style={{ color: '#1E3A8A' }}>
                   <i className="fa-solid fa-chart-pie text-success me-2"></i> Kategori Pengunjung
                 </h5>
-                <p className="small text-muted mb-3">
+                <p className="text-muted mb-3">
                   Persentase komposisi pengunjung berdasarkan kelompok pemustaka:
                 </p>
 
                 <div className="d-flex flex-column gap-3 mb-4">
                   {categories.map((cat, idx) => (
                     <div key={idx}>
-                      <div className="d-flex justify-content-between align-items-center small mb-1">
+                      <div className="d-flex justify-content-between align-items-center mb-1">
                         <span className="fw-semibold text-dark">{cat.label}</span>
                         <span className="text-muted fw-semibold">{cat.count} ({cat.percent}%)</span>
                       </div>
@@ -200,7 +200,7 @@ export default function StatistikPengunjung({ onPageChange }) {
               {/* Info Box Callout */}
               <div className="p-3 rounded-3 border d-flex gap-2" style={{ backgroundColor: '#EFF6FF', borderColor: '#BFDBFE' }}>
                 <i className="fa-solid fa-lightbulb text-primary fs-5 mt-1"></i>
-                <div className="small text-dark lh-sm">
+                <div className="text-dark lh-sm">
                   Pelajar dan mahasiswa merupakan pengunjung terbanyak dengan kontribusi lebih dari <strong>75%</strong> dari total kunjungan.
                 </div>
               </div>
@@ -214,7 +214,7 @@ export default function StatistikPengunjung({ onPageChange }) {
             <h5 className="fw-semibold mb-0 text-dark" style={{ fontSize: '1rem' }}>
               <i className="fa-solid fa-table-list text-primary me-2"></i> Tabel Rekapitulasi Pengunjung
             </h5>
-            <span className="text-muted small">
+            <span className="text-muted">
               <i className="fa-solid fa-clock-rotate-left me-1"></i> Diperbarui secara berkala
             </span>
           </div>
@@ -243,7 +243,7 @@ export default function StatistikPengunjung({ onPageChange }) {
                             style={{ width: `${b.progress}%` }}
                           ></div>
                         </div>
-                        <span className="small text-muted font-monospace">{b.progress}%</span>
+                        <span className="text-muted font-monospace">{b.progress}%</span>
                       </div>
                     </td>
                     <td className="text-center">

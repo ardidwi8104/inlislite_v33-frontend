@@ -171,7 +171,7 @@ export default function BeritaPage({ role = 'petugas' }) {
                 <img src={previewItem.thumbnail} alt={previewItem.judul} style={{ width: '100%', objectFit: 'cover' }} />
               </div>
             ) : null}
-            <div className="d-flex flex-wrap align-items-center gap-3 small text-muted mb-3 border-bottom pb-2">
+            <div className="d-flex flex-wrap align-items-center gap-3 text-muted mb-3 border-bottom pb-2">
               <span className="d-inline-flex align-items-center gap-1"><i className="fa-regular fa-calendar text-primary"></i> {formatIndonesianDate(previewItem.tanggal)}</span>
               <span className="d-inline-flex align-items-center gap-1"><i className="fa-solid fa-user text-primary"></i> {previewItem.publisher || publisher}</span>
               <span className="d-inline-flex align-items-center gap-1"><i className="fa-solid fa-location-dot text-primary"></i> {previewItem.lokasi}</span>
@@ -180,14 +180,14 @@ export default function BeritaPage({ role = 'petugas' }) {
               )}
             </div>
             <h3 className="fw-semibold mb-3 text-dark">{previewItem.judul}</h3>
-            <div className="text-secondary lh-lg" style={{ fontSize: '0.95rem' }}>
+            <div className="text-secondary lh-lg" style={{ fontSize: '1rem' }}>
               {(previewItem.blocks || []).map((b, idx) => {
                 if (b.type === 'text') return <div key={idx} className="mb-3" dangerouslySetInnerHTML={{ __html: b.content }} />;
                 if (b.type === 'image' && b.content) {
                   return (
                     <div key={idx} className="my-3 text-center">
                       <img src={b.content} alt="Sisipan Berita" className="rounded-3 shadow-sm" style={{ maxWidth: '100%', maxHeight: '350px' }} />
-                      {b.caption && <div className="text-muted small fst-italic mt-1">{b.caption}</div>}
+                      {b.caption && <div className="text-muted fst-italic mt-1">{b.caption}</div>}
                     </div>
                   );
                 }
@@ -253,13 +253,13 @@ export default function BeritaPage({ role = 'petugas' }) {
                     <td>
                       <div className="fw-semibold text-dark">{row.judul}</div>
                       {row.updatedAt && new Date(row.updatedAt) > new Date(row.createdAt || row.tanggal) && (
-                        <div className="small text-muted d-flex align-items-center gap-1 mt-1">
-                          <i className="fa-solid fa-pen-to-square" style={{ fontSize: '0.7rem' }} aria-hidden="true"></i>
+                        <div className="text-muted d-flex align-items-center gap-1 mt-1">
+                          <i className="fa-solid fa-pen-to-square" style={{ fontSize: '1rem' }} aria-hidden="true"></i>
                           Diedit {formatRelativeTime(row.updatedAt)}
                         </div>
                       )}
                     </td>
-                    <td className="text-muted small">{formatShortDisplayDate(row.tanggal)}</td>
+                    <td className="text-muted">{formatShortDisplayDate(row.tanggal)}</td>
                     <td className="text-center">
                       <div className="d-flex justify-content-center gap-1">
                         <button type="button" className="berita-action berita-action--preview" title="Preview Berita" onClick={() => handleOpenPreview(row)}><i className="fa-solid fa-eye" aria-hidden="true"></i><span className="visually-hidden">Preview</span></button>
@@ -276,7 +276,7 @@ export default function BeritaPage({ role = 'petugas' }) {
             </table>
           </div>
           <div className="berita-footer">
-            <span className="small text-muted">Showing {filtered.length === 0 ? 0 : startIdx + 1} to {Math.min(startIdx + entries, filtered.length)} of {filtered.length} entries</span>
+            <span className="text-muted">Showing {filtered.length === 0 ? 0 : startIdx + 1} to {Math.min(startIdx + entries, filtered.length)} of {filtered.length} entries</span>
             <nav className="berita-pagination" aria-label="Navigasi halaman">
               <button type="button" disabled={safePage <= 1} onClick={() => setPage(1)} title="Halaman pertama" aria-label="Halaman pertama"><i className="fa-solid fa-angles-left" aria-hidden="true"></i></button>
               <button type="button" disabled={safePage <= 1} onClick={() => setPage(safePage - 1)} title="Sebelumnya" aria-label="Sebelumnya"><i className="fa-solid fa-angle-left" aria-hidden="true"></i></button>

@@ -131,23 +131,23 @@ export default function ProfilSaya({ role = 'admin' }) {
       >
         <form id="profil-page-form" onSubmit={saveProfile} className="row g-2">
           <div className="col-12">
-            <label className="form-label small fw-semibold">Nama Lengkap</label>
+            <label className="form-label fw-semibold">Nama Lengkap</label>
             <input type="text" className="form-control form-control-sm" value={form.name} onChange={(e) => set('name', e.target.value)} required />
           </div>
           <div className="col-sm-6">
-            <label className="form-label small fw-semibold">Email</label>
+            <label className="form-label fw-semibold">Email</label>
             <input type="email" className="form-control form-control-sm" value={form.email} onChange={(e) => set('email', e.target.value)} />
           </div>
           <div className="col-sm-6">
-            <label className="form-label small fw-semibold">No. Telepon</label>
+            <label className="form-label fw-semibold">No. Telepon</label>
             <input type="text" className="form-control form-control-sm" value={form.phone} onChange={(e) => set('phone', e.target.value)} />
           </div>
           <div className="col-sm-6">
-            <label className="form-label small fw-semibold">Provinsi</label>
+            <label className="form-label fw-semibold">Provinsi</label>
             <input type="text" className="form-control form-control-sm" value={form.provinsi} onChange={(e) => set('provinsi', e.target.value)} />
           </div>
           <div className="col-sm-6">
-            <label className="form-label small fw-semibold">Kabupaten / Kota</label>
+            <label className="form-label fw-semibold">Kabupaten / Kota</label>
             <input type="text" className="form-control form-control-sm" value={form.kota} onChange={(e) => set('kota', e.target.value)} />
           </div>
         </form>

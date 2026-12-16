@@ -53,7 +53,7 @@ const ROW_THREE_CARDS = [
 function StatCard({ bg, label, value, icon }) {
   return (
     <div className="bo-stat-card" style={cardBase(bg)}>
-      <div style={{ fontSize: '0.98rem', fontWeight: 600, opacity: 0.95, marginBottom: '4px', paddingRight: '64px', lineHeight: 1.3 }}>
+      <div style={{ fontSize: '1rem', fontWeight: 600, opacity: 0.95, marginBottom: '4px', paddingRight: '64px', lineHeight: 1.3 }}>
         {label}
       </div>
       <div style={{ fontSize: '2rem', fontWeight: 600, lineHeight: 1.05 }}>{value}</div>
@@ -98,7 +98,7 @@ export default function DashboardOverview({ stats = {}, onSendReport, title = 'D
           <button
             type="button"
             className="btn fw-semibold d-inline-flex align-items-center justify-content-center gap-2 px-3 py-2 shadow-sm"
-            style={{ backgroundColor: '#ffffff', color: '#1b3878', borderRadius: '10px', border: 'none', whiteSpace: 'nowrap', fontSize: '0.9rem' }}
+            style={{ backgroundColor: '#ffffff', color: '#1b3878', borderRadius: '10px', border: 'none', whiteSpace: 'nowrap', fontSize: '1rem' }}
             onClick={onSendReport || (() => alert('Laporan perpustakaan berhasil dikirim ke Perpustakaan Nasional RI.'))}
           >
             <i className="fa-solid fa-paper-plane" aria-hidden="true"></i> Kirim Laporan
@@ -107,7 +107,7 @@ export default function DashboardOverview({ stats = {}, onSendReport, title = 'D
       </div>
       <div
         className="d-flex align-items-start gap-2 px-3 py-2 mb-4"
-        style={{ backgroundColor: '#fee2e2', color: '#dc2626', fontSize: '0.9rem', borderRadius: '10px', fontWeight: 500, lineHeight: 1.35, border: '1px solid #fecaca' }}
+        style={{ backgroundColor: '#fee2e2', color: '#dc2626', fontSize: '1rem', borderRadius: '10px', fontWeight: 500, lineHeight: 1.35, border: '1px solid #fecaca' }}
       >
         <i className="fa-solid fa-circle-exclamation mt-1 flex-shrink-0" aria-hidden="true"></i>
         <span>Setiap Perpustakaan Wajib mengirimkan laporan total data setiap bulan</span>

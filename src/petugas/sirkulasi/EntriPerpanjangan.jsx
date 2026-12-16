@@ -140,7 +140,7 @@ export default function EntriPerpanjangan() {
                   <i className="fa-solid fa-barcode"></i>
                 </div>
                 <h6 className="fw-semibold text-dark mb-1">Scan atau Masukkan Barcode Buku</h6>
-                <p className="text-muted small mb-3">
+                <p className="text-muted mb-3">
                   Posisikan scanner pada barcode buku atau ketik manual nomor barcode.
                 </p>
 
@@ -161,7 +161,7 @@ export default function EntriPerpanjangan() {
 
                   {/* Durasi Perpanjangan Selection Cards */}
                   <div className="mb-3 text-start">
-                    <label className="form-label small fw-semibold text-muted">Pilih Durasi Perpanjangan:</label>
+                    <label className="form-label fw-semibold text-muted">Pilih Durasi Perpanjangan:</label>
                     <div className="row g-2 text-center">
                       {[7].map((days) => (
                         <div key={days} className="col-12">
@@ -202,7 +202,7 @@ export default function EntriPerpanjangan() {
 
                 {/* Detail Buku Hasil Cek */}
                 {scannedItem && (
-                  <div className="text-start p-3 bg-light rounded border small">
+                  <div className="text-start p-3 bg-light rounded border">
                     <div className="fw-semibold text-primary mb-1">{scannedItem.judul}</div>
                     <div className="text-muted">Peminjam: <strong className="text-dark">{scannedItem.peminjam}</strong></div>
                     <div className="text-muted">Jatuh Tempo Lama: <span className="badge bg-secondary">{scannedItem.jatuh_tempo_lama}</span></div>
@@ -259,8 +259,8 @@ export default function EntriPerpanjangan() {
                         <td>
                           <div className="fw-semibold text-dark">{h.judul}</div>
                         </td>
-                        <td className="small text-muted">{h.peminjam}</td>
-                        <td className="small">{h.tgl_baru}</td>
+                        <td className="text-muted">{h.peminjam}</td>
+                        <td className="">{h.tgl_baru}</td>
                         <td className="text-center">
                           <span className="badge bg-success-subtle text-success border">
                             {h.durasi}

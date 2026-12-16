@@ -7,7 +7,7 @@ export default function Profil() {
         <div className="mb-4 mb-lg-5" style={{ maxWidth: '70ch' }}>
           <p
             className="fw-semibold mb-2"
-            style={{ color: '#0e7490', fontSize: '0.78rem', letterSpacing: '0.02em' }}
+            style={{ color: '#0e7490', fontSize: '1rem', letterSpacing: '0.02em' }}
           >
             Profil
           </p>
@@ -42,9 +42,9 @@ export default function Profil() {
               </div>
               <div className="card-body">
                 <h6 className="fw-semibold mb-2" style={{ color: '#1b3878' }}>Visi</h6>
-                <p className="text-muted mb-3 small">Terwujudnya masyarakat yang cerdas, berkarakter, dan berwawasan melalui akses literasi yang merata dan berkelanjutan.</p>
+                <p className="text-muted mb-3">Terwujudnya masyarakat yang cerdas, berkarakter, dan berwawasan melalui akses literasi yang merata dan berkelanjutan.</p>
                 <h6 className="fw-semibold mb-2" style={{ color: '#1b3878' }}>Misi</h6>
-                <ul className="list-unstyled small text-muted">
+                <ul className="list-unstyled text-muted">
                   <li className="mb-2">Meningkatkan minat baca dan literasi masyarakat.</li>
                   <li className="mb-2">Menyediakan koleksi buku yang beragam dan aktual.</li>
                   <li className="mb-2">Meningkatkan akses informasi melalui layanan perpustakaan digital.</li>
@@ -61,7 +61,7 @@ export default function Profil() {
                 Tugas Pokok dan Fungsi
               </div>
               <div className="card-body">
-                <ul className="list-unstyled small text-muted">
+                <ul className="list-unstyled text-muted">
                   <li className="mb-2">Penyelenggaraan layanan perpustakaan umum.</li>
                   <li className="mb-2">Pengembangan koleksi dan sumber belajar.</li>
                   <li className="mb-2">Pengelolaan kegiatan literasi dan pembinaan perpustakaan.</li>
@@ -75,7 +75,7 @@ export default function Profil() {
                 Struktur Organisasi
               </div>
               <div className="card-body">
-                <p className="text-muted small">Struktur organisasi Dinas Perpustakaan terdiri dari Kepala Dinas, Sekretaris, dan beberapa bidang/bidang pengelolaan yang menjalankan fungsi-fungsi pelayanan perpustakaan.</p>
+                <p className="text-muted">Struktur organisasi Dinas Perpustakaan terdiri dari Kepala Dinas, Sekretaris, dan beberapa bidang/bidang pengelolaan yang menjalankan fungsi-fungsi pelayanan perpustakaan.</p>
               </div>
             </div>
           </div>
@@ -85,7 +85,7 @@ export default function Profil() {
                 Kepala Dinas &amp; Pegawai
               </div>
               <div className="card-body">
-                <p className="text-muted small">Data kepala dinas dan pegawai Dinas Perpustakaan Kabupaten Penajam Paser Utara tersedia untuk informasi publik sesuai ketentuan yang berlaku.</p>
+                <p className="text-muted">Data kepala dinas dan pegawai Dinas Perpustakaan Kabupaten Penajam Paser Utara tersedia untuk informasi publik sesuai ketentuan yang berlaku.</p>
               </div>
             </div>
           </div>
@@ -98,7 +98,7 @@ export default function Profil() {
                 Sarana dan Prasarana
               </div>
               <div className="card-body">
-                <ul className="list-unstyled small text-muted">
+                <ul className="list-unstyled text-muted">
                   <li className="mb-2">Ruang baca yang nyaman dengan pendingin ruangan.</li>
                   <li className="mb-2">Koleksi buku fisik dan digital.</li>
                   <li className="mb-2">Fasilitas Wi-Fi dan komputer untuk pencarian katalog.</li>

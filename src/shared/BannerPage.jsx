@@ -248,7 +248,7 @@ export default function BannerPage() {
 
           {/* Info data (kiri) + Paginasi (kanan) */}
           <div className="berita-footer">
-            <span className="small text-muted">
+            <span className="text-muted">
               Showing {sorted.length === 0 ? 0 : startIdx + 1} to{' '}
               {Math.min(startIdx + entries, sorted.length)} of {sorted.length} entries
             </span>

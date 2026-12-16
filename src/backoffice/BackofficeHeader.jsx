@@ -80,7 +80,7 @@ export default function BackofficeHeader({ role = 'ADMIN', onLogout, onMenu, onP
                 borderRadius: '50%',
                 backgroundColor: 'rgba(27,56,120,0.1)',
                 color: 'var(--ink)',
-                fontSize: '0.75rem'
+                fontSize: '1rem'
               }}
             >
               <i className="fa-solid fa-user" aria-hidden="true"></i>

@@ -28,7 +28,7 @@ export default function ImportAnggota() {
       <div className="bo-panel-body">
         <form onSubmit={submit} style={{ maxWidth: 640 }}>
           <div className="mb-3">
-            <label className="form-label fw-semibold small">Pilih file Excel *</label>
+            <label className="form-label fw-semibold">Pilih file Excel *</label>
             <input ref={inputRef} type="file" accept=".xls,.xlsx" className="form-control" onChange={onFile} />
             <div className="form-text">Format yang didukung: <strong>.xls / .xlsx</strong>, ukuran maksimal <strong>5MB</strong>. Gunakan template agar kolom sesuai.</div>
           </div>

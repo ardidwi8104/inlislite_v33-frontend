@@ -264,7 +264,7 @@ export default function DaftarEksemplar() {
                       {row.no_barcode}
                     </span>
                   </td>
-                  <td className="small text-muted">{row.tgl_pengadaan}</td>
+                  <td className="text-muted">{row.tgl_pengadaan}</td>
                   <td>
                     <span className="badge bg-light text-dark border font-monospace">{row.no_induk}</span>
                   </td>
@@ -303,7 +303,7 @@ export default function DaftarEksemplar() {
                       {row.status}
                     </span>
                   </td>
-                  <td className="small text-muted">{row.lokasi}</td>
+                  <td className="text-muted">{row.lokasi}</td>
                   <td className="text-center">
                     <div className="d-flex justify-content-center gap-1">
                       <button
@@ -378,7 +378,7 @@ export default function DaftarEksemplar() {
       >
         <form onSubmit={handleSave} className="row g-3">
           <div className="col-md-6">
-            <label className="form-label small fw-semibold">Nomor Barcode Koleksi <span className="text-danger">*</span></label>
+            <label className="form-label fw-semibold">Nomor Barcode Koleksi <span className="text-danger">*</span></label>
             <input
               type="text"
               className={`form-control form-control-sm${eksemplarErrors.no_barcode ? ' is-invalid' : ''}`}
@@ -389,7 +389,7 @@ export default function DaftarEksemplar() {
             {eksemplarErrors.no_barcode && <div className="invalid-feedback">{eksemplarErrors.no_barcode}</div>}
           </div>
           <div className="col-md-6">
-            <label className="form-label small fw-semibold">Nomor Induk <span className="text-danger">*</span></label>
+            <label className="form-label fw-semibold">Nomor Induk <span className="text-danger">*</span></label>
             <input
               type="text"
               className={`form-control form-control-sm${eksemplarErrors.no_induk ? ' is-invalid' : ''}`}
@@ -400,7 +400,7 @@ export default function DaftarEksemplar() {
             {eksemplarErrors.no_induk && <div className="invalid-feedback">{eksemplarErrors.no_induk}</div>}
           </div>
           <div className="col-12">
-            <label className="form-label small fw-semibold">Data Bibliografis (Judul / Pengarang / Penerbit) <span className="text-danger">*</span></label>
+            <label className="form-label fw-semibold">Data Bibliografis (Judul / Pengarang / Penerbit) <span className="text-danger">*</span></label>
             <input
               type="text"
               className={`form-control form-control-sm${eksemplarErrors.data_bib ? ' is-invalid' : ''}`}
@@ -412,7 +412,7 @@ export default function DaftarEksemplar() {
             {eksemplarErrors.data_bib && <div className="invalid-feedback">{eksemplarErrors.data_bib}</div>}
           </div>
           <div className="col-md-6">
-            <label className="form-label small fw-semibold">Tanggal Pengadaan</label>
+            <label className="form-label fw-semibold">Tanggal Pengadaan</label>
             <input
               type="date"
               className="form-control form-control-sm"
@@ -421,7 +421,7 @@ export default function DaftarEksemplar() {
             />
           </div>
           <div className="col-md-6">
-            <label className="form-label small fw-semibold">Lokasi Penyimpanan / Rak</label>
+            <label className="form-label fw-semibold">Lokasi Penyimpanan / Rak</label>
             <input
               type="text"
               className="form-control form-control-sm"
@@ -431,7 +431,7 @@ export default function DaftarEksemplar() {
             />
           </div>
           <div className="col-md-4">
-            <label className="form-label small fw-semibold">Status Ketersediaan</label>
+            <label className="form-label fw-semibold">Status Ketersediaan</label>
             <select
               className="form-select form-select-sm"
               value={formValues.status}
@@ -444,7 +444,7 @@ export default function DaftarEksemplar() {
             </select>
           </div>
           <div className="col-md-4">
-            <label className="form-label small fw-semibold">Aksesibilitas OPAC</label>
+            <label className="form-label fw-semibold">Aksesibilitas OPAC</label>
             <select
               className="form-select form-select-sm"
               value={formValues.opac}
@@ -455,7 +455,7 @@ export default function DaftarEksemplar() {
             </select>
           </div>
           <div className="col-md-4">
-            <label className="form-label small fw-semibold">Digital Right Management (DRM)</label>
+            <label className="form-label fw-semibold">Digital Right Management (DRM)</label>
             <select
               className="form-select form-select-sm"
               value={formValues.drm}

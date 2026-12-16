@@ -18,7 +18,7 @@ export default function StatistikPeminjaman({ onPageChange }) {
           <h1 className="mb-2" style={{ color: '#1b3878', fontSize: 'clamp(1.9rem, 3.2vw, 2.6rem)', lineHeight: 1.06 }}>
             Statistik Peminjaman & Pengembalian
           </h1>
-          <p className="text-muted small mb-0">
+          <p className="text-muted mb-0">
             Rekap peminjaman dan pengembalian buku per bulan
           </p>
         </div>
@@ -35,7 +35,7 @@ export default function StatistikPeminjaman({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">1.070</h4>
-                <div className="text-muted small">Total Dipinjam</div>
+                <div className="text-muted">Total Dipinjam</div>
               </div>
             </div>
           </div>
@@ -50,7 +50,7 @@ export default function StatistikPeminjaman({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">1.008</h4>
-                <div className="text-muted small">Total Dikembalikan</div>
+                <div className="text-muted">Total Dikembalikan</div>
               </div>
             </div>
           </div>
@@ -65,7 +65,7 @@ export default function StatistikPeminjaman({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">62</h4>
-                <div className="text-muted small">Sedang Dipinjam</div>
+                <div className="text-muted">Sedang Dipinjam</div>
               </div>
             </div>
           </div>
@@ -80,7 +80,7 @@ export default function StatistikPeminjaman({ onPageChange }) {
               </span>
               <div>
                 <h4 className="fw-semibold mb-0 text-dark">0</h4>
-                <div className="text-muted small">Terlambat</div>
+                <div className="text-muted">Terlambat</div>
               </div>
             </div>
           </div>

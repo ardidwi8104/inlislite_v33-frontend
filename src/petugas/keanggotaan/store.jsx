@@ -74,7 +74,7 @@ export function Controls({ entries, setEntries, search, setSearch }) {
 export function TableFooter({ startIdx, entries, total, page, setPage, totalPages }) {
   return (
     <div className="berita-footer">
-      <span className="small text-muted">Showing {total === 0 ? 0 : startIdx + 1} to {Math.min(startIdx + entries, total)} of {total} entries</span>
+      <span className="text-muted">Showing {total === 0 ? 0 : startIdx + 1} to {Math.min(startIdx + entries, total)} of {total} entries</span>
       <nav className="berita-pagination" aria-label="Navigasi halaman">
         <button type="button" disabled={page <= 1} onClick={() => setPage(1)} aria-label="Halaman pertama">«</button>
         <button type="button" disabled={page <= 1} onClick={() => setPage(page - 1)} aria-label="Sebelumnya">‹</button>

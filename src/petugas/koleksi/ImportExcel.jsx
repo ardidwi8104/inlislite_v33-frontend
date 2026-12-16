@@ -125,7 +125,7 @@ export default function ImportExcel() {
             >
               <i className="fa-solid fa-cloud-arrow-up fa-3x text-primary mb-3"></i>
               <h5 className="fw-semibold mb-1">Tarik & Letakkan Berkas Excel ke Sini</h5>
-              <p className="text-muted small mb-3">
+              <p className="text-muted mb-3">
                 Mendukung format <strong>.xlsx</strong> atau <strong>.xls</strong> (Maksimal 10 MB)
               </p>
 
@@ -143,7 +143,7 @@ export default function ImportExcel() {
                 <div className="mt-3 p-2 bg-white rounded border d-inline-flex align-items-center gap-2">
                   <i className="fa-solid fa-file-excel text-success fs-5"></i>
                   <span className="fw-semibold text-dark">{file.name}</span>
-                  <span className="text-muted small">({(file.size / 1024).toFixed(1)} KB)</span>
+                  <span className="text-muted">({(file.size / 1024).toFixed(1)} KB)</span>
                   <button
                     type="button"
                     className="btn btn-sm text-danger"
@@ -208,9 +208,9 @@ export default function ImportExcel() {
                         <td><span className="badge bg-light text-dark border font-monospace">{r.no_induk}</span></td>
                         <td className="fw-semibold text-dark">{r.judul}</td>
                         <td>{r.pengarang}</td>
-                        <td className="small text-muted">{r.penerbit}</td>
+                        <td className="text-muted">{r.penerbit}</td>
                         <td className="text-center">{r.tahun}</td>
-                        <td className="small">{r.lokasi}</td>
+                        <td className="">{r.lokasi}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -232,7 +232,7 @@ export default function ImportExcel() {
                   <h6 className="fw-semibold text-primary mb-2">
                     <i className="fa-solid fa-book-bookmark me-2"></i> 1. Kolom Data Katalog (Bibliografis)
                   </h6>
-                  <ul className="small text-muted mb-0 ps-3">
+                  <ul className="text-muted mb-0 ps-3">
                     <li><strong>Judul Utama</strong> (Wajib): Judul lengkap monograf/buku.</li>
                     <li><strong>Pengarang / Penulis</strong>: Nama pengarang (Nama belakang, nama depan).</li>
                     <li><strong>Penerbit</strong>: Nama instansi atau badan penerbit.</li>
@@ -248,7 +248,7 @@ export default function ImportExcel() {
                   <h6 className="fw-semibold text-success mb-2">
                     <i className="fa-solid fa-barcode me-2"></i> 2. Kolom Data Fisik Eksemplar
                   </h6>
-                  <ul className="small text-muted mb-0 ps-3">
+                  <ul className="text-muted mb-0 ps-3">
                     <li><strong>No. Barcode</strong> (Wajib & Unik): Label kode batang fisik buku.</li>
                     <li><strong>No. Induk</strong> (Wajib & Unik): Nomor registrasi inventaris perpustakaan.</li>
                     <li><strong>Tanggal Pengadaan</strong>: Format tanggal YYYY-MM-DD.</li>
@@ -259,7 +259,7 @@ export default function ImportExcel() {
               </div>
             </div>
 
-            <div className="alert alert-warning d-flex align-items-center gap-2 mt-3 mb-0 small">
+            <div className="alert alert-warning d-flex align-items-center gap-2 mt-3 mb-0">
               <i className="fa-solid fa-triangle-exclamation fs-5 text-warning"></i>
               <div>
                 <strong>Catatan Penting:</strong> Baris pertama pada dokumen Excel harus berisi Nama Kolom header sesuai template. Jangan mengubah susunan urutan kolom bawaan sistem agar pembacaan otomatis tidak gagal.

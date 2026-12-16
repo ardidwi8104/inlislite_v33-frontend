@@ -18,7 +18,7 @@ function Section({ title, icon, children, defaultOpen = true }) {
   return (
     <div className="border rounded-3 mb-2 overflow-hidden">
       <button type="button" className="w-100 d-flex align-items-center justify-content-between px-3 py-2 border-0 bg-light text-start" onClick={() => setOpen((o) => !o)}>
-        <span className="fw-semibold small" style={{ color: '#14245a' }}><i className={`${icon} me-2 text-primary`}></i>{title}</span>
+        <span className="fw-semibold" style={{ color: '#14245a' }}><i className={`${icon} me-2 text-primary`}></i>{title}</span>
         <i className={`fa-solid fa-chevron-${open ? 'up' : 'down'} small text-muted`}></i>
       </button>
       {open && <div className="p-3">{children}</div>}
@@ -26,7 +26,7 @@ function Section({ title, icon, children, defaultOpen = true }) {
   );
 }
 function F({ label, required, children, col = 'col-md-4' }) {
-  return <div className={col}><label className="form-label fw-semibold small mb-1">{label}{required && ' *'}</label>{children}</div>;
+  return <div className={col}><label className="form-label fw-semibold mb-1">{label}{required && ' *'}</label>{children}</div>;
 }
 
 export default function EntriAnggota({ onNavigate }) {
@@ -78,7 +78,7 @@ export default function EntriAnggota({ onNavigate }) {
           <h2><i className="fa-solid fa-user-plus" aria-hidden="true"></i> TAMBAH ANGGOTA</h2>
         </div>
         <div className="bo-panel-body pt-2">
-          {saved && <div className="alert alert-success py-2 small"><i className="fa-solid fa-check me-1"></i>Anggota berhasil disimpan.</div>}
+          {saved && <div className="alert alert-success py-2"><i className="fa-solid fa-check me-1"></i>Anggota berhasil disimpan.</div>}
 
           <Section title="Info Personal" icon="fa-solid fa-user">
             <div className="row g-2">
@@ -120,7 +120,7 @@ export default function EntriAnggota({ onNavigate }) {
               <F label="Kelurahan" col="col-md-3"><input className="form-control form-control-sm" value={form.kelurahan} onChange={set('kelurahan')} /></F>
               <F label="RT" col="col-md-2"><input className="form-control form-control-sm" value={form.rt} onChange={set('rt')} /></F>
               <F label="RW" col="col-md-2"><input className="form-control form-control-sm" value={form.rw} onChange={set('rw')} /></F>
-              <div className="col-12"><div className="form-check"><input id="domSama" type="checkbox" className="form-check-input" checked={form.domisiliSama} onChange={set('domisiliSama')} /><label htmlFor="domSama" className="form-check-label small fw-semibold">Sama dengan alamat identitas (domisili)</label></div></div>
+              <div className="col-12"><div className="form-check"><input id="domSama" type="checkbox" className="form-check-input" checked={form.domisiliSama} onChange={set('domisiliSama')} /><label htmlFor="domSama" className="form-check-label fw-semibold">Sama dengan alamat identitas (domisili)</label></div></div>
               {!form.domisiliSama && (
                 <>
                   <F label="Alamat domisili" col="col-12"><input className="form-control form-control-sm" value={form.domAlamat} onChange={set('domAlamat')} /></F>
@@ -145,7 +145,7 @@ export default function EntriAnggota({ onNavigate }) {
             <div className="row g-3 align-items-start">
               <div className="col-md-5">
                 <label className="border rounded-3 d-flex flex-column align-items-center justify-content-center text-muted bg-light" style={{ minHeight: 140, cursor: 'pointer' }}>
-                  {form.foto ? <img src={form.foto} alt="Foto anggota" style={{ maxHeight: 130, maxWidth: '100%', objectFit: 'cover' }} /> : <><i className="fa-solid fa-cloud-arrow-up fa-2x mb-2"></i><span className="small">Drag & drop / pilih foto</span></>}
+                  {form.foto ? <img src={form.foto} alt="Foto anggota" style={{ maxHeight: 130, maxWidth: '100%', objectFit: 'cover' }} /> : <><i className="fa-solid fa-cloud-arrow-up fa-2x mb-2"></i><span className="">Drag & drop / pilih foto</span></>}
                   <input type="file" accept="image/*" className="d-none" onChange={onFoto} />
                 </label>
               </div>
