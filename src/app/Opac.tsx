@@ -23,9 +23,9 @@ export default function Opac() {
   const hasil = useMemo(() => {
     const q = (applied.keyword || '').trim().toLowerCase();
     return [
-      { id: 1, judul: 'Buku Katalog Contoh 1', pengarang: 'Penulis A', penerbit: 'Penerbit X', tahun: '2023', isbn: '978-979-987654-0', sinopsis: 'Sinopsis buku contoh 1', ketersediaan: 'Tersedia', bibid: 'BIB001' },
-      { id: 2, judul: 'Buku Katalog Contoh 2', pengarang: 'Penulis B', penerbit: 'Penerbit Y', tahun: '2022', isbn: '978-979-987654-1', sinopsis: 'Sinopsis buku contoh 2', ketersediaan: 'Dipinjam', bibid: 'BIB002' },
-      { id: 3, judul: 'Buku Katalog Contoh 3', pengarang: 'Penulis C', penerbit: 'Penerbit Z', tahun: '2021', isbn: '978-979-987654-2', sinopsis: 'Sinopsis buku contoh 3', ketersediaan: 'Tersedia', bibid: 'BIB003' },
+      { id: 1, judul: 'Buku Katalog Contoh 1', pengarang: 'Penulis A', penerbit: 'Penerbit X', tahun: '2023', isbn: '978-979-987654-0', sinopsis: 'Sinopsis buku contoh 1', ketersediaan: 'Tersedia', bibid: 'BIB001', subjek: 'Fiksi' },
+      { id: 2, judul: 'Buku Katalog Contoh 2', pengarang: 'Penulis B', penerbit: 'Penerbit Y', tahun: '2022', isbn: '978-979-987654-1', sinopsis: 'Sinopsis buku contoh 2', ketersediaan: 'Dipinjam', bibid: 'BIB002', subjek: 'Non-Fiksi' },
+      { id: 3, judul: 'Buku Katalog Contoh 3', pengarang: 'Penulis C', penerbit: 'Penerbit Z', tahun: '2021', isbn: '978-979-987654-2', sinopsis: 'Sinopsis buku contoh 3', ketersediaan: 'Tersedia', bibid: 'BIB003', subjek: 'Sastra' },
     ].filter((b) => {
       if (q) {
         const field = b.judul.toLowerCase();
