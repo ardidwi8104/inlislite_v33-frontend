@@ -1,6 +1,7 @@
 "use client";
 
 import './globals.css';
+import '@/index.css';
 import type { ReactNode } from 'react';
 import { useEffect } from 'react';
 import Navbar from '@/components/Navbar';
