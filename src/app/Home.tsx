@@ -152,7 +152,7 @@ export default function Home({ onPageChange }: HomeProps) {
           {/* Recent News List (Kolom Kanan) */}
           <div className="col-12 col-lg-5">
             <div className="d-flex flex-column gap-3">
-              {[newsData.slice(1, 4)] as Array<{slug: string, title: string, date: string, thumbnail: string, desc: string}>}.map((n) => (
+              {[newsData.slice(1, 4)].map((n: any) => (
                 <a
                   key={n.slug}
                   href={`#berita/${n.slug}`}
