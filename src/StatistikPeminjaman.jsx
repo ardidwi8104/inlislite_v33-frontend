@@ -14,7 +14,10 @@ export default function StatistikPeminjaman({ onPageChange }) {
     <section className="py-4" style={{ backgroundColor: '#F8FAFC', minHeight: '85vh', color: '#1E293B' }}>
       <div className="container-fluid px-3 px-md-5" style={{ maxWidth: '1240px' }}>
         
-        <div className="mb-4">
+        <div className="mb-4" style={{ maxWidth: '70ch' }}>
+          <p className="fw-semibold mb-2" style={{ color: '#0e7490', fontSize: '1rem', letterSpacing: '0.02em' }}>
+            Statistik
+          </p>
           <h1 className="mb-2" style={{ color: '#1b3878', fontSize: 'clamp(1.9rem, 3.2vw, 2.6rem)', lineHeight: 1.06 }}>
             Statistik Peminjaman & Pengembalian
           </h1>
