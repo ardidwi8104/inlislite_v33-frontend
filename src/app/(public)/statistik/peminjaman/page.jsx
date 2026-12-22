@@ -7,5 +7,5 @@ import { pageToPath } from '@/lib/publicRoutes';
 
 export default function StatistikPeminjamanPage() {
   const router = useRouter();
-  return <StatistikPeminjaman onPageChange={(page: string) => router.push(pageToPath(page))} />;
+  return <StatistikPeminjaman onPageChange={(page) => router.push(pageToPath(page))} />;
 }

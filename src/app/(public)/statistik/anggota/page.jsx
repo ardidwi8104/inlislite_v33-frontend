@@ -7,5 +7,5 @@ import { pageToPath } from '@/lib/publicRoutes';
 
 export default function StatistikAnggotaPage() {
   const router = useRouter();
-  return <StatistikAnggota onPageChange={(page: string) => router.push(pageToPath(page))} />;
+  return <StatistikAnggota onPageChange={(page) => router.push(pageToPath(page))} />;
 }

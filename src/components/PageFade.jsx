@@ -3,9 +3,9 @@
 import { usePathname } from 'next/navigation';
 import React, { useEffect, useRef } from 'react';
 
-export default function PageFade({ children }: { children: React.ReactNode }) {
+export default function PageFade({ children }) {
   const pathname = usePathname();
-  const ref = useRef<HTMLDivElement | null>(null);
+  const ref = useRef(null);
 
   useEffect(() => {
     const root = ref.current;
@@ -23,7 +23,7 @@ export default function PageFade({ children }: { children: React.ReactNode }) {
       '.home-koleksi-card',
     ];
 
-    const nodes = Array.from(root.querySelectorAll<HTMLElement>(selectors.join(',')));
+    const nodes = Array.from(root.querySelectorAll(selectors.join(',')));
     const targets = nodes.filter((el) => !el.closest('.no-reveal') && !el.dataset.revealBound);
 
     // Only animate elements that are below the fold (or near bottom edge) so
@@ -53,7 +53,7 @@ export default function PageFade({ children }: { children: React.ReactNode }) {
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            (entry.target as HTMLElement).classList.add('is-visible');
+            entry.target.classList.add('is-visible');
             io.unobserve(entry.target);
           }
         });

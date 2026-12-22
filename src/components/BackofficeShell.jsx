@@ -9,7 +9,7 @@ import BackofficeFooter from '@/shared/BackofficeFooter';
 import { pathToMenu, menuToPath } from '@/lib/routes';
 import { getLibraryStats, getSessionRole } from '@/lib/libraryStore';
 
-export default function BackofficeShell({ children }: { children: React.ReactNode }) {
+export default function BackofficeShell({ children }) {
   const router = useRouter();
   const pathname = usePathname() || '/';
   const [role] = useState(() => getSessionRole());
@@ -38,7 +38,7 @@ export default function BackofficeShell({ children }: { children: React.ReactNod
     return null;
   }
 
-  const setActiveMenu = (menu: string) => {
+  const setActiveMenu = (menu) => {
     router.push(menuToPath(menu));
   };
 

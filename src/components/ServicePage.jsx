@@ -1,17 +1,32 @@
 import Link from 'next/link';
 import React from 'react';
-import PageHeader, { type Crumb } from './PageHeader';
+import PageHeader from './PageHeader';
 
-export type ServiceSection = {
-  title: string;
-  icon?: string;
-  paragraphs?: string[];
-  list?: string[];
-  steps?: string[];
-};
+/**
+ * @typedef {Object} ServiceSection
+ * @property {string} title
+ * @property {string} [icon]
+ * @property {string[]} [paragraphs]
+ * @property {string[]} [list]
+ * @property {string[]} [steps]
+ */
 
-export type ServiceInfo = { label: string; value: string };
+/**
+ * @typedef {Object} ServiceInfo
+ * @property {string} label
+ * @property {string} value
+ */
 
+/**
+ * @param {Object} props
+ * @param {string} props.eyebrow
+ * @param {string} props.title
+ * @param {string} props.description
+ * @param {import('./PageHeader').Crumb[]} props.crumbs
+ * @property {ServiceSection[]} props.sections
+ * @property {{ title: string; items: ServiceInfo[]; note?: string }} props.info
+ * @property {{ title: string; text: string; href: string; label: string }} [props.cta]
+ */
 export default function ServicePage({
   eyebrow,
   title,
@@ -20,14 +35,6 @@ export default function ServicePage({
   sections,
   info,
   cta,
-}: {
-  eyebrow: string;
-  title: string;
-  description: string;
-  crumbs: Crumb[];
-  sections: ServiceSection[];
-  info: { title: string; items: ServiceInfo[]; note?: string };
-  cta?: { title: string; text: string; href: string; label: string };
 }) {
   return (
     <>

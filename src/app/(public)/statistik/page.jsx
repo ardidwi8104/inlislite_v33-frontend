@@ -7,5 +7,5 @@ import { pageToPath } from '@/lib/publicRoutes';
 
 export default function StatistikPage() {
   const router = useRouter();
-  return <Statistik onPageChange={(page: string) => router.push(pageToPath(page))} />;
+  return <Statistik onPageChange={(page) => router.push(pageToPath(page))} />;
 }

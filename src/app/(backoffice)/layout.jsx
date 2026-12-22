@@ -5,9 +5,8 @@ import React from 'react';
 import { usePathname } from 'next/navigation';
 import LoginBackoffice from '@/components/LoginBackoffice';
 import BackofficeShell from '@/components/BackofficeShell';
-import type { ReactNode } from 'react';
 
-export default function BackofficeGroupLayout({ children }: { children: ReactNode }) {
+export default function BackofficeGroupLayout({ children }) {
   const pathname = usePathname() || '';
 
   if (pathname === '/login-backoffice') {

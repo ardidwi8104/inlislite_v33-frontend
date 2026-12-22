@@ -7,5 +7,5 @@ import { pageToPath } from '@/lib/publicRoutes';
 
 export default function StatistikPengunjungPage() {
   const router = useRouter();
-  return <StatistikPengunjung onPageChange={(page: string) => router.push(pageToPath(page))} />;
+  return <StatistikPengunjung onPageChange={(page) => router.push(pageToPath(page))} />;
 }

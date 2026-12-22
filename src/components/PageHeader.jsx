@@ -1,19 +1,25 @@
 import React from 'react';
 
-export type Crumb = { label: string; href?: string };
+/**
+ * @typedef {Object} Crumb
+ * @property {string} label
+ * @property {string} [href]
+ */
 
+/**
+ * @param {Object} props
+ * @param {string} [props.eyebrow]
+ * @param {string} props.title
+ * @param {string} [props.description]
+ * @param {Crumb[]} [props.crumbs]
+ * @param {React.ReactNode} [props.children]
+ */
 export default function PageHeader({
   eyebrow,
   title,
   description,
-  crumbs: _crumbs = [],
+  crumbs = [],
   children,
-}: {
-  eyebrow?: string;
-  title: string;
-  description?: string;
-  crumbs?: Crumb[];
-  children?: React.ReactNode;
 }) {
   return (
     <header className="page-head">

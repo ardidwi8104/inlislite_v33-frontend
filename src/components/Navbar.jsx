@@ -1,20 +1,10 @@
-﻿'use client';
+'use client';
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import React, { useEffect, useRef, useState } from 'react';
 
-type NavChild = { label: string; href: string };
-
-type NavItem = {
-  label: string;
-  href: string;
-  icon: string;
-  items?: NavChild[];
-  match?: string[];
-};
-
-const NAV_ITEMS: NavItem[] = [
+const NAV_ITEMS = [
   { label: 'Beranda', href: '/', icon: 'fa-solid fa-house' },
   {
     label: 'Profil',
@@ -63,9 +53,9 @@ const NAV_ITEMS: NavItem[] = [
 
 export default function Navbar() {
   const pathname = usePathname() || '/';
-  const [openMenu, setOpenMenu] = useState<string | null>(null);
+  const [openMenu, setOpenMenu] = useState(null);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const navRef = useRef<HTMLElement | null>(null);
+  const navRef = useRef(null);
 
   useEffect(() => {
     setOpenMenu(null);
@@ -73,14 +63,14 @@ export default function Navbar() {
   }, [pathname]);
 
   useEffect(() => {
-    const onKeyDown = (event: KeyboardEvent) => {
+    const onKeyDown = (event) => {
       if (event.key === 'Escape') {
         setOpenMenu(null);
         setMobileOpen(false);
       }
     };
-    const onOutside = (event: MouseEvent) => {
-      if (navRef.current && !navRef.current.contains(event.target as Node)) {
+    const onOutside = (event) => {
+      if (navRef.current && !navRef.current.contains(event.target)) {
         setOpenMenu(null);
       }
     };
@@ -92,7 +82,7 @@ export default function Navbar() {
     };
   }, []);
 
-  const isActive = (item: NavItem) => {
+  const isActive = (item) => {
     if (item.href === '/') return pathname === '/';
     const list = item.match || [item.href];
     return list.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`));
