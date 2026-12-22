@@ -11,12 +11,12 @@ export default function KontakPage() {
   const [form, setForm] = useState(initialForm);
   const [sent, setSent] = useState(false);
 
-  const update = (field: keyof typeof initialForm, value: string) => {
+  const update = (field, value) => {
     setForm((prev) => ({ ...prev, [field]: value }));
     setSent(false);
   };
 
-  const submit = (event: React.FormEvent) => {
+  const submit = (event) => {
     event.preventDefault();
     setSent(true);
     setForm(initialForm);

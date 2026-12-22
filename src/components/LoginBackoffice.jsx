@@ -9,7 +9,7 @@ export default function LoginBackoffice() {
 
   return (
     <Login
-      onLogin={(role: string, username: string) => {
+      onLogin={(role, username) => {
         try {
           window.localStorage.setItem(
             'inlislite.backoffice-session',

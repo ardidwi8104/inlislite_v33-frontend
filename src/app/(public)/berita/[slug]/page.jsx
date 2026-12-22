@@ -6,7 +6,7 @@ import React, { useEffect, useState } from 'react';
 import { newsData } from '@/data/beritaData';
 
 export default function DetailBeritaPage() {
-  const params = useParams<{ slug: string }>();
+  const params = useParams();
   const slug = typeof params?.slug === 'string' ? params.slug : '';
   const current = newsData.find((item) => item.slug === slug) || newsData[0];
   const others = newsData.filter((item) => item.slug !== current.slug).slice(0, 4);

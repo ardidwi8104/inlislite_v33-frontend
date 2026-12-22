@@ -24,7 +24,7 @@ const LAYANAN = [
   { icon: 'fa-solid fa-magnifying-glass', title: 'Layanan Referensi & Digital', desc: 'Bantuan penelusuran referensi serta akses koleksi digital dan e-buku.' },
 ];
 
-function BlueButton({ href, children }: { href: string; children: React.ReactNode }) {
+function BlueButton({ href, children }) {
   return (
     <Link
       href={href}
@@ -53,9 +53,9 @@ export default function Home() {
     return () => clearInterval(t);
   }, [slides.length]);
 
-  const go = (dir: number) => setActive((i) => (i + dir + slides.length) % slides.length);
+  const go = (dir) => setActive((i) => (i + dir + slides.length) % slides.length);
 
-  const onSearch = (e: React.FormEvent) => {
+  const onSearch = (e) => {
     e.preventDefault();
     const q = query.trim();
     router.push(q ? `/opac?q=${encodeURIComponent(q)}` : '/opac');
